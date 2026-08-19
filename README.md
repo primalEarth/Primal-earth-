@@ -22,6 +22,7 @@ is in this repository — not in a chat log or a document on someone's desktop.
 | **About to implement anything** | [`Docs/DesignAuthority/07_CONFLICT_REGISTER.md`](Docs/DesignAuthority/07_CONFLICT_REGISTER.md) **first.** Several numbers that look settled are not |
 | **Wondering what state the work is in** | [`Docs/Implementation/CurrentMilestone.md`](Docs/Implementation/CurrentMilestone.md) |
 | **Wondering why something was decided** | [`Docs/Implementation/DecisionLog.md`](Docs/Implementation/DecisionLog.md) |
+| **Picking up this project cold, with no chat history** | [`Docs/HANDOFF_MASTER.md`](Docs/HANDOFF_MASTER.md) — the full record of what was analysed, what was decided, and what is still unruled |
 | **Looking for a specific number or recipe** | `06` calibration · `08` resources · `09` recipes · `10` building · `11` map-only data. If it is in none of them, it may be deliberately undefined — check `07` §6 and **do not invent it** |
 
 ### Why `CLAUDE.md` matters
