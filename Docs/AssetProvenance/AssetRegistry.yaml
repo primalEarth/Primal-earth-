@@ -1,0 +1,112 @@
+# =============================================================================
+# AssetRegistry.yaml
+# Primal Earth — asset provenance and licensing record
+#
+# Ticket: P0-004
+#
+# EVERY imported, generated, or externally sourced production asset MUST have an
+# entry here BEFORE it enters the production project. This is a hard requirement
+# from the DH bible Book V and the Implementation Pack Book V, not a convention.
+#
+# Purely procedural assets authored inside Unreal from project-internal geometry
+# still get an entry, with source_type: unreal_native, so the pipeline history is
+# complete.
+# =============================================================================
+
+schema_version: 1
+last_updated: 2026-08-18
+status: initialised - no production assets yet
+
+# -----------------------------------------------------------------------------
+# REQUIRED FIELDS - every entry
+# -----------------------------------------------------------------------------
+# asset_id              Stable identifier, matches the naming standard
+# source_type           unreal_native | dcc_authored | procedural | generated |
+#                       licensed_free | licensed_paid | placeholder
+# source_uri_or_tool    URL, marketplace item, or the tool and version used
+# license               Exact license name and version. "unknown" is never valid
+# cost                  Currency and amount, or 0
+# prompt_or_procedure   For generated assets, the retained prompt. For procedural,
+#                       the graph or script and its parameters
+# editable_source_path   Path to the .blend / .zpr / source file, in repo or LFS
+# imported_path         Content path inside the Unreal project
+# modifications         What was changed after import
+# reviewer              Who approved it
+# status                proposed | approved | in_use | superseded | rejected
+# replacement_ticket    REQUIRED for source_type: placeholder
+# -----------------------------------------------------------------------------
+
+# -----------------------------------------------------------------------------
+# ASSET PIPELINE PREFERENCE ORDER - follow top to bottom
+# -----------------------------------------------------------------------------
+# 1. Reuse an already licensed project asset that fits the approved art direction
+# 2. Create with Unreal native modeling, geometry scripting, PCG, materials,
+#    Niagara, Control Rig, or editor scripting
+# 3. Create with an installed DCC through automation, importing source plus
+#    editable files
+# 4. Use legally permitted generated assets, retaining prompts and source records
+# 5. Acquire a paid or free third-party asset ONLY after license review, and
+#    paid approval where required
+# 6. Milestone placeholder ONLY when none of the above is available, with a named
+#    replacement ticket and a deadline
+# -----------------------------------------------------------------------------
+
+# -----------------------------------------------------------------------------
+# HARD RULES
+# -----------------------------------------------------------------------------
+# - No third-party proprietary code, assets, exact layouts, or protected
+#   expression may be copied from any commercial game.
+# - Money is never spent and no license is accepted without product-owner
+#   approval.
+# - Generated or procedural assets must be checked for visual quality, collision,
+#   scale, UVs and materials, LOD/HLOD/Nanite suitability, naming, and
+#   performance before use.
+# - A placeholder may not survive the production-quality gate for the milestone
+#   it represents.
+# - Debug primitives live in Developer or clearly tagged prototype content.
+# - The final world must not look like an uncurated marketplace collage.
+# -----------------------------------------------------------------------------
+
+assets: []
+
+# -----------------------------------------------------------------------------
+# Example entry - the shape to follow. Not a real asset.
+# -----------------------------------------------------------------------------
+# assets:
+#   - asset_id: SM_DH_Boulder_Granite_01
+#     source_type: procedural
+#     source_uri_or_tool: Unreal Geometry Script, UE 5.x
+#     license: project-owned
+#     cost: 0
+#     prompt_or_procedure: >
+#       GS_DH_BoulderGenerator, seed 41, granite profile, 3 LOD bands,
+#       Nanite enabled, simplified collision hull
+#     editable_source_path: Content/Developer/Procedural/GS_DH_BoulderGenerator
+#     imported_path: /Game/Environment/DwarvenHighlands/Modular/Rocks/SM_DH_Boulder_Granite_01
+#     modifications: pivot moved to functional base, UV1 lightmap channel added
+#     reviewer: pending
+#     status: proposed
+# -----------------------------------------------------------------------------
+
+# -----------------------------------------------------------------------------
+# TOOLCHAIN AUDIT - required by DH bible section 40, P0 obligation
+# Record what is actually available, and the deterministic import pipeline and
+# fallback for each. Blank until the P0 toolchain audit runs on a machine with
+# the production toolchain installed.
+# -----------------------------------------------------------------------------
+toolchain_audit:
+  status: not yet performed
+  blocker: >
+    The session that created this file runs in a remote cloud container with no
+    Unreal Engine, no DCC tooling, and no GPU. The audit must run on a
+    workstation with the production toolchain installed. See
+    Docs/Implementation/CurrentMilestone.md for the full blocker report.
+  required_entries:
+    - unreal_engine_version
+    - dcc_tools_available
+    - image_generation_tools_available
+    - model_generation_tools_available
+    - audio_tools_available
+    - animation_tools_available
+    - deterministic_import_pipeline_per_tool
+    - fallback_workflow_per_tool

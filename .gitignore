@@ -1,0 +1,79 @@
+# =============================================================================
+# Primal Earth — Unreal Engine 5 project
+# =============================================================================
+
+# --- Unreal generated directories ---
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+
+# --- Generated project files ---
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj/
+*.xcworkspace/
+
+# --- Compiled artifacts ---
+*.obj
+*.pdb
+*.lib
+*.dll
+*.exe
+*.so
+*.dylib
+*.a
+*.o
+
+# --- Packaged builds ---
+Packaged/
+Builds/
+Dist/
+*.pak
+*.utoc
+*.ucas
+
+# --- Local configuration, never commit ---
+Config/*Local*.ini
+Config/DefaultEngine_Local.ini
+*.env
+.env
+.env.*
+secrets.yaml
+credentials.json
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editor/tool scratch ---
+*.tmp
+*.temp
+*.log
+*.bak
+*~
+Tools/ClaudeAutomation/_scratch/
+Tools/ClaudeAutomation/**/__pycache__/
+*.pyc
+
+# =============================================================================
+# DELIBERATELY TRACKED — do not add these to the ignore list
+# =============================================================================
+# Content/**            Unreal .uasset and .umap files are the project. Track
+#                       them. Use Git LFS for large binary assets rather than
+#                       ignoring them.
+# Docs/**               Design authority. The whole point of this repository.
+# tuning/**             Authoritative gameplay values.
+# Config/Default*.ini   Shared project configuration, including the gameplay tag
+#                       registry.
+# Source/**             All C++.
+# =============================================================================
