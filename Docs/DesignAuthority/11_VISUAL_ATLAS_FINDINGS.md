@@ -16,10 +16,14 @@ Images live in `VisualAtlas/DwarvenHighlands/`, named `DH_01` … `DH_62` to mat
 > is *silent*, these are the only source, and where they *disagree*, that is a conflict to
 > report.
 
-**Review status:** 11 of 62 read in detail — the regional atlases and the district masters that
-carry the legends. The remaining ~51 are per-district variants of the same overlay types
-(resource, ecology, build/PvP, terrain, locator) plus architectural concept sheets. Findings
-below are from the 11.
+**Review status: 29 of 62 read in detail.** That covers **every distinct sheet type**, all
+seven district masters, all three regional atlases, the build/PvP poster, both resource concept
+sheets, all six architectural concept sheets read, the façade collection, and the underground
+map. The 33 unread are per-district *variants* of types now characterised (resource overlay,
+ecology map, build/PvP sheet, terrain overview, regional locator) plus three atmosphere pieces.
+Their **taxonomies are captured**; what remains in them is per-district specifics —
+sector-by-sector creature assignments, local PvP notes, local densities — which matter when
+P4–P6 reach those districts. See §9 for the exact unread list.
 
 | # | Map | Why it matters |
 |---|---|---|
@@ -79,11 +83,30 @@ Each district master prints its **own five-band elevation key**. Crown Summit ro
 and CM's key has exactly five bands, so E indexes the district's local key rather than the
 region-wide DH-E1…E6. See §5 — this is entangled with a datum problem.
 
-### P — PvP exposure, taxonomy not found
+### P — PvP Exposure (DH_28, three tiers) ✅ DECODED
 
-DH_03 carries a **PvP Flow Overlay** (Major Conflict Corridor · High Visibility Pass /
-Chokepoint · Flanking / Alternative Pressure · Convoy / Staging Area) and DH_55 marks discrete
-**PVP Pressure / Conflict** points. Neither is a numbered 1–3 scale. **P remains undecoded.**
+The Highrock **Build-Zone and PvP Exposure Detail Sheet** prints exactly three tiers:
+
+| Tier | Inferred P |
+|---|---|
+| High Exposure | **P3** |
+| Moderate Exposure | **P2** |
+| Low Exposure | **P1** |
+
+Crown Summit routes use only P2 and P3, which fits: CM-R2 Deepgate Freight Road — the district's
+main artery — is **P3 / High Exposure**, while the Royal Summit Spine Path is P2.
+
+The same sheet supplies the **Build Suitability** scale — Strong (Ideal Build) · Moderate
+(Buildable) · Limited (Challenging) — and a full approach taxonomy: Primary Siege Approach ·
+Secondary Attack Route · Cliff-Flank Route (Infantry) · **Cliff-Flank Route (Rock Lizard)** ·
+Heavy-Haul/Cart Route · Pack-Creature Route · Retreat/Reinforcement Route. Markers include
+Overlook/Sniper Point, Chokepoint, Loading Site, and Protected/No-Build Buffer.
+
+> **This sheet type is the one DH-CR-012 reports missing for Crown Summit.** The format exists
+> for Highrock, so the absent CM sheet can be reconstructed from this template rather than
+> invented.
+
+**All four axes now have identified taxonomies.** Only D's 4-vs-5 tier count is open.
 
 ---
 
@@ -349,3 +372,258 @@ mandatory water corridor.
 **Before implementing any number from a map**, check whether a written spec covers it. If the
 written spec is silent, the map is the source and the value should be recorded in the
 DecisionLog as map-derived. If they disagree, it is a conflict — report it.
+
+---
+
+## 8. Second review pass — the remaining eighteen sheets
+
+### 8.1 `DA_DH_ClearanceProfile` exists, with measurements (DH_60)
+
+The Crown Summit monumental architecture sheet prints the clearance-class scale as figures with
+dimensions. **This is the profile `DA_DH_ClearanceProfile` was specified to hold.**
+
+| Class | Dimension |
+|---|---|
+| Player | ~2 m |
+| Pack Beast | ~2.5 m |
+| Freight Cart | ~4 m wide |
+| Cyclops Scale Freight | ~10 m+ long |
+| **Large Creature** | **~6 m+ tall** |
+
+**This likely resolves C-09.** The Tree Ent at 18–24 ft (5.5–7.3 m) falls inside the existing
+**Large Creature (~6 m+ tall)** class — so the class is not missing, the Ent simply is not named
+in it. The Royal Freight Gate is additionally annotated "Freight Clearance ~6 m+ Wide," and the
+Great Drop Bridge sheet gives a ~10–15 m deck scale.
+
+### 8.2 The unregistered resources have full production concept art (DH_07, DH_08)
+
+**This escalates C-36 from "map legend entries" to "approved node art."**
+
+`DH_07` is a dedicated sheet titled **"Dwarven Highlands Rare and Special Resources"** rendering
+seven harvestable nodes: **Granite · Silver Ore · Runestone · Storm Crystal · Sulfur · Dwarven
+Salvage Pile · Quarry Rubble Pile.** Runestone is a standing stone with *glowing* rune carvings.
+
+`DH_08` **"Mineral Variants"** adds five node visuals: Highland Granite Boulder · **Alpine
+Riverstone Cluster** · Dwarven Quarry Stone · **Mountain Wall Metal Seam** · **Mountain Wall
+Coal Seam.**
+
+Two consequences beyond C-36. **Riverstone now has art too.** And the two "Mountain Wall" seams
+are **wall-integrated nodes, not freestanding boulders** — which the harvest-proxy architecture
+(C-27) must handle as a distinct placement class.
+
+### 8.3 Build suitability has six classes, not five (DH_12)
+
+`DH_12` is actually titled **"Build Suitability and PvP Flow Map"**, not "Strategy Map Poster."
+
+| Map class | Written equivalent |
+|---|---|
+| 1 Large Settlement Zones (Best for Cities & Strongholds) | DH-B1 |
+| 2 Medium Defensive Zones (Strong Defensive Advantage) | DH-B2 |
+| 3 Hidden Outpost Zones (Concealed / Hard to Find) | DH-B3 |
+| 4 Temporary Camp Zones (Short-Term / Forward Camps) | DH-B4 |
+| 5 Limited-Build Zones (Utility Pockets / Restricted) | **DH-B5 (part)** |
+| 6 Permanent No-Build Zones (World Objects / Corridors) | **DH-B5 (part)** |
+
+**Written DH-B5 collapses two distinct map classes.** Limited-build utility pockets and
+permanent no-build cores are different rules and should be separate tags.
+
+The sheet's stated design purpose is worth quoting: *"Guides where players can build, how
+attackers can reach, and where routes must remain open to ensure fair play and strategic
+diversity."* Its PvP overlay adds **Bypass Routes (Prevent Full Lockdown)** and **Protected
+Travel Corridors (Must Remain Open)** — the anti-monopoly rules made spatial.
+
+### 8.4 Stonewater Ruins, Crownwall, and Hammerfall gain full structure
+
+The written bible gives these three districts **prose only — no sector, route, or build-zone
+codes.** The masters supply all of it.
+
+**Stonewater Ruins (DH_17)** — R1 Lower Stonewater Gate · R2 Western Masonry Quarter · R3 Old
+Civic Spine · R4 Workshop & Foundry Ward · R5 Aqueduct & Waterworks Quarter · R6 Ironvein
+Freight District · R7 Hallward Heights. Routes **R-R1…R-R9**, including **R-R9 Rooftop & Parapet
+Network.** Build zones **R-A…R-F.**
+
+**Crownwall (DH_33)** — C1 Crownwater Lower Apron · C2 Western Crownwall Shelves · C3 Seven
+Kings Road · C4 Central Crownwater Steps · C5 Eastern Crownwall Traverse · C6 Northern Alpine
+Bowl · C7 Frostline and Broken Crown Approaches. Build zones **C-A…C-F.** Its regional note
+introduces an economic mechanic: *"Control roads & chokepoints to **tax trade** and secure
+resource flows."*
+
+**Hammerfall (DH_39)** — H1 Stonewater Approach · H2 Fallen Foundry · H3 Western Bridgehead ·
+H4 Central Bastion (Protected) · H5 Gorge Floor · H6 Eastern Bridgehead · H7 Broken Crown Pass.
+
+### 8.5 Two whole traversal systems with no written basis
+
+**Rooftop Movement classes (DH_20)** — RT-1 Open Rooftops (Easy Traverse) · RT-2 Partial Cover ·
+RT-3 High/Vertical · RT-4 Restricted/Hazardous. A four-tier vertical traversal grammar for ruin
+districts, tied to R-R9.
+
+**Migration Routes (DH_20)** — nine named creature migration corridors, RM-1…RM-9: North
+Crownwall · Highland Shelf · Western Ridge · Ironvein Supply · Aqueduct Corridor · Eastern
+Terrace · Southern Valley · Watercourse Migration · Trade Road Migration.
+
+### 8.6 Creature AI behaviour, in production detail
+
+`DH_39` is the richest ecology sheet in the set. It carries **five species absent from every
+written roster** — **War Boar · River Stalker · Grove Stalker · Stone Hound · Gore Mauler** —
+plus Scavengers (rats, vultures), each with an authored behaviour spec:
+
+| Species | Behaviour |
+|---|---|
+| River Stalker | Lurks in deep pools and under bridges; ambushes swimmers and creatures drinking; most active at night and during storms |
+| Grove Stalker | Stealth hunter in trees and brush; strikes ambushers and isolated players |
+| Stone Hound | Pack hunter in rocky mid-terrain; guards pathways and resource shelves; more active in daylight |
+| Gore Mauler | Aggressive, territorial; charges from brush and cave mouths; roams riverbanks and lower gorge |
+| Giant Mountain Goat | Herds along upper cliffs; flees combat; **can be spooked into stampedes** |
+
+`DH_33` adds **movement-pattern classes** usable directly by the Wildlife Director: Goat
+**Grazing Circuit** · Wolf **Territory Chain** · Forge Boar **Mineral Route** · Eagle **Nesting
+Cliffs** · Cyclops **Rotating Patrol.**
+
+`DH_39` also defines **weather-driven behaviour**: rain makes river creatures more active ·
+foundry venting attracts scavengers · gust winds send eagles soaring and goats to sheltered
+ledges · night gives predators the gorge. And a five-tier **Activity Intensity** scale.
+
+**Alpha variants (DH_20)** — "**Alpha Wolf Eligible Territory**" and "**Alpha Cave Bear Eligible
+Territory**" use the same rotating-eligibility pattern as the salvage caches. Alpha wild variants
+appear in no written document; the level model's Apex tier is a different concept.
+
+Also from `DH_20`: **"Cave Bear dens reset on server cycles"** — a persistence rule — and a
+designed **low-hostility transit core** (R3, "no normal hostile habitats") plus **Emergency Route
+Buffers**.
+
+### 8.7 Storm Roc — C-37 corrected
+
+`DH_20` states plainly: **"Storm Roc (External Presence Only) — Not a local habitat; periodic
+overflight,"** and its notes repeat *"Storm Roc appears only as external event (not a local
+habitat)."*
+
+**Storm Roc is therefore not an unregistered DH species.** It is an explicit flyover event,
+consistent with the written roster placing it under Sky/Mythical. **Struck from C-37.**
+
+### 8.8 Great Drop Bridge and Upper Ember — DH-CR-002 and the thermal rules verified
+
+`DH_47` is the Great Drop Bridge hero sheet, and it forecloses any operational reading:
+subtitled *"STATIC ENVIRONMENTAL LANDMARK • PERMANENTLY DEPLOYED • NON-MECHANICAL,"* with
+*"Purely decorative—no gameplay function"* on the chains and counterweights, *"Machinery
+explains functionality but is not interactive,"* and in the gameplay notes **"No activation, no
+power, no repair objectives."** It also confirms *"Bridge is a major route, not the only route"*
+and details six route layers across the gorge including **Alternate Bypasses** that
+*"prevent total bridge monopolization."*
+
+`DH_61` Upper Ember: *"**Non-functional and ancient—no power, no mechanisms**"* ✓. Nine named
+material studies and six Dwarven thermal warning glyph designs. The **rune-etched service marks
+and pressure runes** ground Runestone (§8.2) in the established visual language.
+
+### 8.9 Engine-level direction the written docs omit
+
+`DH_32` Highrock quarry sheet carries an **Unreal Engine Notes** panel: modular rock faces and
+quarry cuts · layered landscape materials (granite, scree, soil) · **Nanite for rock detail,
+Lumen for lighting** · foliage sparse and localised in cracks and soil.
+
+**Lumen is specified nowhere in the written documents.** The DH bible names Nanite, HLOD, and
+material strategy but never a global illumination choice.
+
+The same sheet gives hard dimensions: **Cart Road 6–8 m wide · Pack Path 2–3 m wide · Vertical
+Change 5–20 m · Remnant Density ~5–8%** (matching written Highrock). `DH_16` gives the Highland
+Freight Bridge **10–12 m usable width for carts and pack animals**, matching the written
+freight-bridge class exactly.
+
+### 8.10 Ruin-density conflicts — and proof the correction register works
+
+`DH_54` Broken Crown Royal Road sheet states **"Moderate ruins density ~10–15%"** and
+**"Sparse ruins ~10% coverage."** **DH-CR-005 sets Broken Crown at ~2–4%, max ~5% per sector** —
+a 3–5× contradiction, and the atlas index annotates this very image with the corrected figure.
+
+**This is the Visual Authority Rule and the correction register doing exactly their job**: the
+sheet carries a stale percentage and the written rule overrides it. Logged as **C-45** with the
+image located, so nobody art-passes to 15%.
+
+`DH_46` Hammerfall then prints a **Ruin Density Guide of 30%** — and Hammerfall has **no written
+density figure at all**. Given that BC's sheet needed a 3–5× correction, 30% should not be
+trusted without a ruling.
+
+### 8.11 The underground map is reference-only, and that matters
+
+`DH_11` is correctly quarantined, but it contains content the surface rules forbid: a legend
+class for **Relic / Boss Areas**, **Sealed Progression Gates**, a **Boss Activation Chamber** at
+Crown Vault, **Trap Corridors**, and the note *"Sealed gates require keys or progression events
+to open."*
+
+**The surface spec states Crown Vault is "Sealed — no boss chamber or mechanism."** The
+underground map contradicts that directly. Because interiors are deferred under DH-CR-006 this
+is a **future** conflict, not a live one — but it must never be read as authorization. Logged as
+**C-48.**
+
+One useful detail: *"Vertical shafts may have lifts, winches, or **climb routes**"* — evidence
+the **climb system of C-30 was intended**, not merely referenced by accident. It also confirms
+the VS1 "small sealed maintenance entrance" as the underground map's **Stonewater Valley Edge
+(Vent Shaft)**.
+
+### 8.12 Label artifacts and naming, newly located
+
+| Artifact | Where | Correct form |
+|---|---|---|
+| "Bighorn Ram" | DH_03 | **Armored Ram** (DH-CR-009) |
+| "Gray Wolf" | DH_03 | **Mountain Wolf** (DH-CR-009) |
+| "HIGHIROCK" in title | DH_31 | Highrock — the typo the atlas index flags |
+| "Ironwind Service Shelf" | DH_25, zone HQ-E | **Ironvein** Service Shelf, per DH_31's table |
+| "Emberwash Reach — Dominion of Emberwash" | DH_33 global inset | **Ashen Reach** is the region; Emberwash is the river |
+| "Downaren Highlands" | DH_28 | Unattested elsewhere. Probably an artifact like "Drenatter Falls" |
+| "The Isolded" | DH_61 | Presumably "The Isolated" |
+
+### 8.13 More objective-flavoured language
+
+Beyond C-41's seasonal events, three sheets carry progression or NPC implications:
+
+- `DH_17` design notes: **"Restore aqueduct flow to unlock water systems"** and **"Reopen roads
+  to reestablish trade connectivity."** "Unlock" is objective language.
+- `DH_39` bridge notes: **"Maintenance crews work during daylight hours"** — implies ambient
+  NPCs, and no NPC system exists in any written document.
+- `DH_39`: **"Bridge cache rotation draws traffic multiple times per day"** — a scheduled
+  rotation cadence.
+- `DH_16`: **"Fishing Access Shelf"** and **"Deep Current (Navigation)"** — reinforcing C-42's
+  river-transport question and implying a fishing loop.
+
+All are logged under C-41 and C-42 rather than as new entries, since they are the same two
+questions: are dynamic/scheduled world events approved, and is river transport a system?
+
+### 8.14 Density caution on the atmosphere pieces
+
+`DH_09` Rivers and Ruins is a pure vista with four labels and no legend — but it renders **ruins
+scattered densely across the whole landscape**, far above the 1–15% district targets and against
+*"the Highlands are not one continuous ruined city."* It is a mood piece and the Visual Authority
+Rule covers it, but it is exactly the image most likely to mislead an art pass. **Use the written
+density figures, not this composition.**
+
+---
+
+## 9. Coverage — exactly what has and has not been read
+
+**Read in detail (29):** DH_03, 04, 05, 06, 07, 08, 09, 11, 12, 13, 14, 16, 17, 20, 25, 28, 31,
+32, 33, 38, 39, 46, 47, 54, 55, 56, 60, 61, 62.
+
+That is every regional atlas, the build/PvP poster, both resource concept sheets, all seven
+district masters, the underground map, the façade collection, six architectural concept sheets,
+one instance each of the ecology and build/PvP overlay types, and one locator.
+
+**Not yet read (33)** — all per-district variants of characterised types, plus three atmosphere
+pieces:
+
+| Group | Sheets |
+|---|---|
+| Atmosphere / cover | DH_01, DH_02, DH_10 |
+| Stonewater Valley | DH_15 terrain overview |
+| Stonewater Ruins | DH_18, 19, 21, 22, 23, 24 |
+| Highrock | DH_26, 27, 29, 30 |
+| Crownwall | DH_34, 35, 36, 37 |
+| Hammerfall | DH_40, 41, 42, 43, 44, 45 |
+| Broken Crown | DH_48, 49, 50, 51, 52, 53 |
+| Crown Summit | DH_57, 58, 59 |
+
+**What is still in them:** per-district sector-by-sector creature assignments, local PvP flow
+notes, local resource densities, per-district elevation keys (each a C-40 data point), and the
+two Hammerfall bridge-corridor maps. **Nothing structural** — every taxonomy, legend, and scale
+in the atlas has now been captured from at least one sheet of each type.
+
+**Read these when the phase reaches the district:** the Stonewater Ruins and Hammerfall sets
+before P5, Broken Crown and Crown Summit before P6. Highrock's four before P4.

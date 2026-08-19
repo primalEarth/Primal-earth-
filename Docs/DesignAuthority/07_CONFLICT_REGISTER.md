@@ -166,7 +166,7 @@ which is what the addendum does anyway.
 | **C-06** | The fifth river is unnamed. Map text promises five, "binding the realms of stone, wood, fire, ice, and shattered magic"; only Crown, Stonewater, Elderflow, and Emberwash are named | Name the "shattered magic" river and its source region before world blockout |
 | **C-07** | The Master Game Blueprint is routed as authority but broadly superseded — treats Primal Earth as one future region, DH as a biome, and its Appendix A lists ~40 obsolete building assets under a replaced tier scheme | Formally strike the superseded sections so nobody builds from that list |
 | **C-08** | Goblin Underways is an approved map region but underground by definition, and underground content is deferred | Acknowledge the region is gated, or approve a surface-only interpretation |
-| **C-09** | Companion clearance vs the 3 m grid. Troll is 14+ ft, Tree Ent 18–24 ft. `DA_DH_ClearanceProfile` covers player, mount, cart, heavy creature, and Cyclops — **the Ent is absent** and no gate is specified as Ent-passable | **Now answerable with real numbers.** DH_62 gives measured clearances for all six entrances (Ironvein ~8–10 × ~6–7 m through Deepgate ~20–22 × ~15–18 m) and prints five clearance silhouettes — Player · Human · Pack Beast · Rock Lizard · Cyclops — **with the Ent absent from all six sheets**, confirming the gap exactly. A 5.5–7.3 m Ent clears Deepgate and Crown Vault but is marginal at Ironvein. Still needs a ruling adding an Ent class |
+| ~~**C-09**~~ ✅ | **LIKELY RESOLVED 2026-08-19 — see C-50.** Companion clearance vs the 3 m grid. Troll is 14+ ft, Tree Ent 18–24 ft. `DA_DH_ClearanceProfile` covers player, mount, cart, heavy creature, and Cyclops — **the Ent is absent** and no gate is specified as Ent-passable | **Now answerable with real numbers.** DH_62 gives measured clearances for all six entrances (Ironvein ~8–10 × ~6–7 m through Deepgate ~20–22 × ~15–18 m) and prints five clearance silhouettes — Player · Human · Pack Beast · Rock Lizard · Cyclops — **with the Ent absent from all six sheets**, confirming the gap exactly. A 5.5–7.3 m Ent clears Deepgate and Crown Vault but is marginal at Ironvein. Still needs a ruling adding an Ent class |
 | **C-10** | Master Blueprint §22 describes the Tree Ent as a "living settlement keeper" with cultivation and regrowth; the Ent bible states it **never repairs ordinary buildings** | Strike the Blueprint entry |
 | **C-24** | **Upper Ember tag namespace.** The Implementation Pack §14 lists `District.DH.UpperEmber` under Districts; the DH bible §50 stable-ID register and the handoff both say `Environment.DH.UpperEmber` | **Working decision: `Environment.DH.UpperEmber`.** The district registry lists exactly seven districts and Upper Ember is not among them — it is a protected thermal sub-environment inside Crown Summit, whose sector is CM6. Registering an eighth district would make the tag hierarchy misdescribe the region. Blocks P0-005 tag creation if unresolved. |
 | **C-25** | **Addendum phase mapping vs the pack's actual tickets.** Addendum Part I.5 assigns Progression, Combat, Temperature, and Armor recipes to **P1**. The pack's P1 is eight tickets (P1-001…008) with **no** combat, armor, temperature, or XP ticket, and its gate reads "join, move, survive, interact, harvest, craft, store, die, respawn, reconnect" | Either add **P1-009 progression, P1-010 combat, P1-011 temperature, P1-012 armor** with an extended P1 gate, or treat the addendum mapping as aspirational. Recommendation: new tickets, so the gate keeps describing what it actually proved |
@@ -221,10 +221,23 @@ registry**, and ignoring them means shipping resource overlays the maps contradi
 |---|---|---|
 | **Highland Deer** | DH_14 creature territories, DH_06 "Starter Wildlife: Deer" | **Partly vindicates C-23** — the Addendum did not invent it. It is on an approved DH map. Still absent from the written roster |
 | **Forest Panther** | DH_14, "Southern Fallsward" | Written roster assigns Forest Panther to **Elderwood.** Fallsward transitions to Elderwood, so ecologically sensible — but unwritten for DH |
-| **Storm Roc** | DH_03 "Summit airspace", DH_55 "Storm Roc Airspace", DH_06 territory | Written roster places Storm Roc under Sky/Mythical, not DH surface. **Three maps** |
+| ~~Storm Roc~~ | — | ✅ **STRUCK 2026-08-19.** DH_20 states "**External Presence Only — not a local habitat; periodic overflight**" and its notes repeat "appears only as external event." Consistent with the written Sky/Mythical placement. **Not an unregistered species** |
 | **Lynx**, **Dire Boar** | DH_06 "Predators" | Neither in any written roster |
 | **Rabbits**, **Small Birds** | DH_06 "Starter Wildlife" | Ambient fauna; may be presentation only |
 | **Undead guardians, dwarven constructs** | DH_06 "Ruins & Undead" | **No undead or construct appears in any written roster.** The most significant addition |
+| **War Boar** | DH_39 large creatures | A third boar alongside Regular Boar and Forge Boar, or a relabel of one |
+| **River Stalker** | DH_39, with full behaviour spec | Lurks in deep pools and under bridges; ambushes swimmers; night/storm active |
+| **Grove Stalker** | DH_39, with full behaviour spec | Stealth hunter in trees and brush |
+| **Stone Hound** | DH_39, with full behaviour spec | Pack hunter, rocky mid-terrain, daylight active |
+| **Gore Mauler** | DH_39, with full behaviour spec | Territorial charger from brush and cave mouths |
+| **Scavengers** (rats, vultures) | DH_39 small creatures | Attracted by foundry venting |
+| **Alpha Wolf / Alpha Cave Bear** | DH_20 "Alpha ... Eligible Territory" | **A rotating alpha-variant system.** Distinct from the level model's Apex tier, which is a companion reward. Appears in no written document |
+
+> **Five of these — River Stalker, Grove Stalker, Stone Hound, Gore Mauler, War Boar — arrive
+> with authored behaviour, activity windows, and territory types on DH_39.** That is more
+> specification than several *approved* species have. They are either an intended roster
+> expansion or a parallel draft; either way the written roster and these sheets cannot both be
+> complete.
 
 Also confirmed as **label artifacts** per DH-CR-009, now precisely located: DH_03 prints
 **"Bighorn Ram"** for Armored Ram and **"Gray Wolf"** for Mountain Wolf.
@@ -382,3 +395,128 @@ Do not invent these. Expose them as data and request a decision.
 | Worldforged recipe | **Intentionally deferred** pending cross-region rare-material economy. Do not invent a placeholder ingredient | Low |
 | Server rates and decay durations generally | Server configuration | Low |
 | Monetization and release platforms | Not defined in any document | Low |
+
+---
+
+## PART 3C — RAISED BY THE SECOND ATLAS PASS
+
+### C-45 — Ruin density: concept sheets carry stale percentages
+
+| District | Concept sheet says | Written / register says |
+|---|---|---|
+| **Broken Crown** (DH_54) | "Moderate ruins density **~10–15%**" and "Sparse ruins **~10% coverage**" | **DH-CR-005: ~2–4% average, max ~5% per sector** |
+| **Hammerfall** (DH_46) | Ruin Density Guide: **30%** | **No written figure exists** |
+| Highrock (DH_32) | "~5–8%" | ~5–8% ✅ agrees |
+
+Broken Crown is a **3–5× contradiction**, and the atlas index annotates that very image with the
+corrected figure — which is the Visual Authority Rule and DH-CR-005 working as designed. **The
+written figure governs; the sheet is stale.** Logged so nobody art-passes Broken Crown to 15%.
+
+**Hammerfall's 30% is the live question.** It is unopposed because no written Hammerfall density
+exists, and Hammerfall is legitimately "the most industrial surface district." But it is 2× the
+Stonewater Ruins target and 6× Highrock, and the neighbouring sheet needed a 3–5× correction.
+**Needed:** a written Hammerfall density figure.
+
+### C-46 — Two traversal systems with no written basis
+
+**Rooftop Movement classes** (DH_20) — RT-1 Open Rooftops (Easy Traverse) · RT-2 Partial Cover ·
+RT-3 High/Vertical · RT-4 Restricted/Hazardous. Tied to route **R-R9 Rooftop & Parapet Network**
+in the Stonewater Ruins master. A four-tier vertical traversal grammar for ruin districts,
+implying authored traversal links and a movement-class system.
+
+**Migration Routes** (DH_20) — nine named creature migration corridors RM-1…RM-9, plus
+`DH_39`'s eight movement-route types and `DH_33`'s movement patterns (Grazing Circuit · Territory
+Chain · Mineral Route · Rotating Patrol).
+
+Neither appears in any written document. Both are directly relevant to
+`UMRNavigationLogisticsSubsystem` and `UMRWildlifeDirectorSubsystem`. **Needed:** confirm whether
+these are intended systems or planning annotation.
+
+### C-47 — Alpha creature variants with rotating eligibility
+
+DH_20 marks "**Alpha Wolf Eligible Territory**" and "**Alpha Cave Bear Eligible Territory**" —
+the same eligible-but-not-always-active pattern as the Tier 3 salvage caches (C-43).
+
+An alpha wild-variant tier appears in **no** written document. It is **not** the level model's
+Apex tier, which is a companion reward gated on natural level-100 acquisition. This would be a
+separate wild-spawn variant system with its own rotation state and persistence.
+
+DH_20 also states "**Cave Bear dens reset on server cycles**," a persistence rule with no written
+equivalent.
+
+### C-48 — The underground map contains a Crown Vault boss chamber
+
+**Deferred, not live — but it must never be read as authorization.**
+
+DH_11 is correctly marked reference-only, and DH-CR-006 defers all interiors. It nonetheless
+contains: a **Relic / Boss Areas** legend class · **Sealed Progression Gates** · a **Boss
+Activation Chamber** at Crown Vault (6b) · **Trap Corridors** at the Hall of the Fallen King ·
+and the note *"Sealed gates require keys or progression events to open."*
+
+**The surface spec states Crown Vault is "Sealed — no boss chamber or mechanism."** The map
+contradicts it directly. Since interiors are deferred this is a future conflict, but it should be
+resolved before any interior phase opens, and **nothing in DH_11 authorizes surface work.**
+
+One incidental benefit: DH_11's *"vertical shafts may have lifts, winches, or **climb routes**"*
+is evidence that **C-30's climb system was intended**, not referenced by accident.
+
+### C-49 — "Emberwash Reach" versus "Ashen Reach"
+
+The global-reference inset on DH_33 labels the volcanic region **"EMBERWASH REACH — Dominion of
+Emberwash."** The official world map and Master Vision name the region **Ashen Reach**, with
+**Emberwash** being its river. The inset conflates the two. Housekeeping, alongside C-13.
+
+Also newly located: **"Downaren Highlands"** on DH_28, describing the Western Lower Highlands.
+Attested nowhere else — probably an artifact in the family of "Drenatter Falls." And **"The
+Isolded"** on DH_61, presumably "The Isolated."
+
+### C-50 — Clearance profile located; C-09 likely resolved
+
+DH_60 prints the clearance-class scale with dimensions, which is the content
+`DA_DH_ClearanceProfile` was specified to hold:
+
+| Class | Dimension |
+|---|---|
+| Player | ~2 m |
+| Pack Beast | ~2.5 m |
+| Freight Cart | ~4 m wide |
+| Cyclops Scale Freight | ~10 m+ long |
+| **Large Creature** | **~6 m+ tall** |
+
+**C-09 asked for an Ent clearance class. One already exists.** A Tree Ent at 18–24 ft
+(5.5–7.3 m) falls inside **Large Creature (~6 m+ tall)**. The class is not missing; the Ent is
+simply not named as a member.
+
+Cross-checks: Royal Freight Gate "Freight Clearance ~6 m+ Wide" · Great Drop Bridge deck
+~10–15 m · Highland Freight Bridge 10–12 m usable width, matching the written freight-bridge
+class exactly · DH_32 gives Cart Road 6–8 m and Pack Path 2–3 m.
+
+**Needed:** confirm the Ent is a Large Creature for clearance purposes, and populate
+`DA_DH_ClearanceProfile` from this table. Then C-09 closes.
+
+### C-51 — Written DH-B5 collapses two distinct build classes
+
+DH_12's build-suitability legend has **six** classes where the written spec has five:
+
+| Map class | Written |
+|---|---|
+| 1 Large Settlement Zones | DH-B1 |
+| 2 Medium Defensive Zones | DH-B2 |
+| 3 Hidden Outpost Zones | DH-B3 |
+| 4 Temporary Camp Zones | DH-B4 |
+| **5 Limited-Build Zones** (utility pockets / restricted) | **DH-B5** |
+| **6 Permanent No-Build Zones** (world objects / corridors) | **DH-B5** |
+
+Limited-build utility pockets and permanent no-build cores are **different placement rules** and
+should be separate categories and separate `Protection.*` tags. **Needed:** split DH-B5, or
+confirm the map's class 5 is an unapproved subdivision.
+
+### C-52 — Lumen is specified only on a concept sheet
+
+DH_32's Unreal Engine Notes panel specifies "**Nanite for rock detail, Lumen for lighting**."
+The DH bible's technical standards name Nanite, HLOD, collision, PCG, and material strategy but
+**never a global illumination choice**, and Lumen has real dedicated-server and performance
+implications at the ~80-player target.
+
+**Needed:** confirm Lumen as the lighting path, or record it as concept-sheet art direction
+rather than a technical decision.
