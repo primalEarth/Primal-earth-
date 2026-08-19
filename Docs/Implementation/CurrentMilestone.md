@@ -57,12 +57,18 @@ repository, with full text under `SourceDocuments/`. **The Global Building & Str
 Bible arrived complete on 2026-08-19**, which closes the last blocking document gap: P2-001,
 P2-003, and P3-005 no longer depend on unsupplied recipes.
 
-**Still never supplied**, and each affects a specific later phase rather than the active one:
-Surface Production Specification Parts 1–4 (holds the CM route T/D/E/P legend, P6) · the Siege
-and Automated Defenses bible (partly superseded by Addendum Part G, P4+) · the Crown Summit
-Build-Zone and PvP visual (DH-CR-012, written rules govern) · the Implementation Pack's 26
-companion YAML files (content reproduced in its docx) · race bibles for the five unspecified
-races (C-05).
+**The 62 DH visual atlas maps are now committed** to
+`Docs/DesignAuthority/VisualAtlas/DwarvenHighlands/`, and several are labeled **Phase 2A /
+Phase 2D** — they are pieces of the **Surface Production Specification** previously listed as
+missing. They carry production data absent from every written document. Extracted findings and
+the nine conflicts they raise are in `11_VISUAL_ATLAS_FINDINGS.md`.
+
+**Still never supplied**, each affecting a later phase rather than the active one: a *written*
+Surface Production Specification Parts 1–4 (the overlays cover much of it; **P** in the route
+codes is still undecoded) · the Siege and Automated Defenses bible (largely superseded by
+Addendum Part G, P4+) · the Crown Summit Build-Zone and PvP visual (DH-CR-012, written rules
+govern) · the Implementation Pack's 26 companion YAML files (content reproduced in its docx) ·
+race bibles for the five unspecified races (C-05).
 
 ---
 
@@ -79,8 +85,15 @@ races (C-05).
    progression, combat, temperature, and armor systems.
 7. **Settle C-33 and C-35** before P2-005 — the Spike Barricade recipe disagreement and the
    Addendum-only Reinforced Gate. Neither blocks earlier P2 tickets.
-8. **Approve the P0 plan**, then execute P0-004 through P0-006 as far as this environment
-   allows.
+8. **Rule on C-36 before P3-006** — eight resources appear on approved maps but not in the
+   locked registry, including Silver on three maps with its own eligibility mechanic. Resource
+   distribution cannot be placed correctly until this is approved or struck.
+9. **Rule on C-40 before any thermal calibration** — the district maps use a local five-band
+   absolute elevation key with a 900 m valley floor while the written bands are 0–2,300 m
+   region-relative. One ruling covers all districts; this also supersedes the earlier V-02
+   recommendation.
+10. **Approve the P0 plan**, then execute P0-004 through P0-006 as far as this environment
+    allows.
 
 ---
 

@@ -82,8 +82,18 @@ Ascended.
 > older percentages.
 
 105 approved visual references exist across the source bibles. The index is in
-`SourceDocuments/VisualAtlasIndex.md`. The 62 Dwarven Highlands images are embedded in
-the two DH Surface Bible `.docx` files and can be extracted when a ticket needs them.
+`SourceDocuments/VisualAtlasIndex.md`.
+
+**All 62 Dwarven Highlands images are now committed** to
+`VisualAtlas/DwarvenHighlands/`, named `DH_01` … `DH_62` to match the index.
+
+> **These maps are not decoration.** Several overlays are labeled **"Phase 2A"** and
+> **"Phase 2D"** — they are pieces of the **Surface Production Specification** this bible cites
+> at rank 3, and they carry production data found in no written document: slope-degree travel
+> classes, danger bands, entrance clearance dimensions, salvage tiers, logistics circuits, and
+> the whole VS1 build-zone and crossing layout. Extracted findings and the conflicts they raise
+> are in `11_VISUAL_ATLAS_FINDINGS.md`. The Visual Authority Rule still governs: where a written
+> spec speaks, it wins; where it is silent, these are the source; where they disagree, report it.
 
 **Reference only, not production authority:** the Dwarven Highlands Underground Map.
 Underground interiors are deferred.

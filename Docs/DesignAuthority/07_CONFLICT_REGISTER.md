@@ -131,6 +131,11 @@ Forge Boar, Armored Ram, Rock Lizard, Giant Eagle, Cyclops (rare), Frostward Yet
 DH-CR-009 locks official creature common names. **Needed:** approve Highland Deer as a
 roster addition or strike it from the addendum tables.
 
+> **Update 2026-08-19 — the Addendum did not invent it.** Highland Deer appears in DH_14's
+> creature-territory legend and as "Deer" under DH_06's Starter Wildlife. It is on approved DH
+> maps. It remains absent from the *written* roster, so the conflict stands — but the burden has
+> shifted toward the written roster being the incomplete source. Folded into **C-37**.
+
 ### V-02 — Highrock elevation, map vs bible
 
 The Highrock master map places the district at **900–2,100 m**; the bible assigns
@@ -143,8 +148,12 @@ Authority Rule already states images are *"not exact heightmaps, GIS data, final
 measurements, or code specifications."* The written band therefore wins by existing rule,
 which is what the addendum does anyway.
 
-**Working decision:** use the bible's DH-E3 650–1,150 m. Recommend downgrading V-02 from
-blocking to a caption correction.
+**Working decision:** use the bible's DH-E3 650–1,150 m.
+
+> **SUPERSEDED 2026-08-19 — see C-40.** The earlier recommendation to downgrade V-02 to a
+> caption correction was wrong. Every district master uses a local five-band absolute elevation
+> key with a 900 m valley floor, so V-02 is one instance of a **systemic parallel scheme**, not
+> a single map typo. It needs one ruling covering all districts.
 **Note:** the register defining V-01 and V-02 has not been supplied to this repo.
 
 ---
@@ -157,7 +166,7 @@ blocking to a caption correction.
 | **C-06** | The fifth river is unnamed. Map text promises five, "binding the realms of stone, wood, fire, ice, and shattered magic"; only Crown, Stonewater, Elderflow, and Emberwash are named | Name the "shattered magic" river and its source region before world blockout |
 | **C-07** | The Master Game Blueprint is routed as authority but broadly superseded — treats Primal Earth as one future region, DH as a biome, and its Appendix A lists ~40 obsolete building assets under a replaced tier scheme | Formally strike the superseded sections so nobody builds from that list |
 | **C-08** | Goblin Underways is an approved map region but underground by definition, and underground content is deferred | Acknowledge the region is gated, or approve a surface-only interpretation |
-| **C-09** | Companion clearance vs the 3 m grid. Troll is 14+ ft, Tree Ent 18–24 ft. `DA_DH_ClearanceProfile` covers player, mount, cart, heavy creature, and Cyclops — **the Ent is absent** and no gate is specified as Ent-passable | Clearance-class pass covering all five companions |
+| **C-09** | Companion clearance vs the 3 m grid. Troll is 14+ ft, Tree Ent 18–24 ft. `DA_DH_ClearanceProfile` covers player, mount, cart, heavy creature, and Cyclops — **the Ent is absent** and no gate is specified as Ent-passable | **Now answerable with real numbers.** DH_62 gives measured clearances for all six entrances (Ironvein ~8–10 × ~6–7 m through Deepgate ~20–22 × ~15–18 m) and prints five clearance silhouettes — Player · Human · Pack Beast · Rock Lizard · Cyclops — **with the Ent absent from all six sheets**, confirming the gap exactly. A 5.5–7.3 m Ent clears Deepgate and Crown Vault but is marginal at Ironvein. Still needs a ruling adding an Ent class |
 | **C-10** | Master Blueprint §22 describes the Tree Ent as a "living settlement keeper" with cultivation and regrowth; the Ent bible states it **never repairs ordinary buildings** | Strike the Blueprint entry |
 | **C-24** | **Upper Ember tag namespace.** The Implementation Pack §14 lists `District.DH.UpperEmber` under Districts; the DH bible §50 stable-ID register and the handoff both say `Environment.DH.UpperEmber` | **Working decision: `Environment.DH.UpperEmber`.** The district registry lists exactly seven districts and Upper Ember is not among them — it is a protected thermal sub-environment inside Crown Summit, whose sector is CM6. Registering an eighth district would make the tag hierarchy misdescribe the region. Blocks P0-005 tag creation if unresolved. |
 | **C-25** | **Addendum phase mapping vs the pack's actual tickets.** Addendum Part I.5 assigns Progression, Combat, Temperature, and Armor recipes to **P1**. The pack's P1 is eight tickets (P1-001…008) with **no** combat, armor, temperature, or XP ticket, and its gate reads "join, move, survive, interact, harvest, craft, store, die, respawn, reconnect" | Either add **P1-009 progression, P1-010 combat, P1-011 temperature, P1-012 armor** with an extended P1 gate, or treat the addendum mapping as aspirational. Recommendation: new tickets, so the gate keeps describing what it actually proved |
@@ -172,6 +181,146 @@ blocking to a caption correction.
 
 ---
 
+## PART 3B — RAISED BY THE VISUAL ATLAS
+
+The 62 approved DH maps carry production data absent from the written bible, and several
+overlays are labeled **Phase 2A / Phase 2D** — pieces of the Surface Production Specification.
+Detail in `11_VISUAL_ATLAS_FINDINGS.md`.
+
+### C-36 — Eight resources appear on approved maps but not in the locked registry
+
+**BLOCKING for P3-006 and P4.**
+
+| Resource | Where | Treatment on the map |
+|---|---|---|
+| **Riverstone** | DH_13, DH_14, DH_06 | Splitstone Riverlands resource identity; listed under Highlands Resources |
+| **Quarry Rubble** | DH_14, DH_06 | Highrock Shoulder resource identity |
+| **Silver Ore** | DH_06, DH_25, DH_56 | "Rare Silver Seam (Cliff)"; **"Silver (Rare Eligibility)"**; scarcity rating "Very Low (Eligibility)" |
+| **Runestone** | DH_06 | Rare & Special Resources |
+| **Storm Crystal** | DH_06, DH_56 | Rare & Special; **has its own "Storm Crystal Exposure Cores" protected zone class** |
+| **Sulfur** | DH_06 | Rare & Special Resources |
+| **Dwarven Salvage** | DH_06 | Rare & Special Resources |
+| **Dwarven Alloy Scrap** | DH_06 | Rare & Special Resources |
+
+The locked registry is 17 raw core + 4 secondary + processed + Granite, and the handoff's
+**SIMPLIFICATION RULES explicitly forbid adding materials.** But Silver appears on **three
+separate approved maps** with a dedicated eligibility mechanic and a scarcity rating, and Storm
+Crystal has its own protected-zone class. **These are not generated label artifacts.**
+
+Salvage is at least partly supported in writing — the DH bible lists "salvage" among Stonewater
+Ruins gameplay, and DH_56 defines a full four-tier salvage system — but no salvage *item*
+exists in the registry.
+
+**Needed:** approve each as a registry addition, or strike it from the maps. Written rules win
+by the authority stack, so **implementing them without a ruling would violate the locked
+registry**, and ignoring them means shipping resource overlays the maps contradict.
+
+### C-37 — Creatures on approved maps but not in the written DH roster
+
+| Species | Where | Note |
+|---|---|---|
+| **Highland Deer** | DH_14 creature territories, DH_06 "Starter Wildlife: Deer" | **Partly vindicates C-23** — the Addendum did not invent it. It is on an approved DH map. Still absent from the written roster |
+| **Forest Panther** | DH_14, "Southern Fallsward" | Written roster assigns Forest Panther to **Elderwood.** Fallsward transitions to Elderwood, so ecologically sensible — but unwritten for DH |
+| **Storm Roc** | DH_03 "Summit airspace", DH_55 "Storm Roc Airspace", DH_06 territory | Written roster places Storm Roc under Sky/Mythical, not DH surface. **Three maps** |
+| **Lynx**, **Dire Boar** | DH_06 "Predators" | Neither in any written roster |
+| **Rabbits**, **Small Birds** | DH_06 "Starter Wildlife" | Ambient fauna; may be presentation only |
+| **Undead guardians, dwarven constructs** | DH_06 "Ruins & Undead" | **No undead or construct appears in any written roster.** The most significant addition |
+
+Also confirmed as **label artifacts** per DH-CR-009, now precisely located: DH_03 prints
+**"Bighorn Ram"** for Armored Ram and **"Gray Wolf"** for Mountain Wolf.
+
+**Needed:** approve or strike each. The undead/construct entry in particular implies a creature
+category with no design behind it.
+
+### C-38 — District lettering A–L versus the seven written districts
+
+The regional maps (DH_04, DH_05, DH_06) subdivide the Highlands into **twelve lettered areas**
+with different boundaries from the seven written districts. Four have no written district at
+all: **Eastern Highland Meadows · Stonewater Falls / Elderwood Verge · Ironvein Mine Entrances ·
+Crown of the Mountain.**
+
+The letters are also **inconsistent between maps**: DH_04 labels Eastern Highland Meadows **J**
+with G unassigned; DH_05 labels the same area **G** with no J.
+
+**Needed:** confirm whether A–L is a superseded scheme, a finer planning layer beneath the seven
+districts, or the intended production subdivision. This affects `DA_MRDistrictDefinition`
+boundaries and `District.DH.*` tags.
+
+### C-39 — VS1 dimensions disagree
+
+DH_13's Map Information panel: **valley length ~4–5 km, width ~1.5–2.5 km.**
+Written spec: **~3.5 × 3.0 km** macro district with a 6–8 km² polished focus.
+
+Different aspect ratio, not just different numbers. Affects P3-002 terrain blockout and the
+World Partition cell plan.
+
+### C-40 — A third elevation scheme, and V-02 is systemic rather than a typo
+
+**This revises the earlier recommendation to downgrade V-02.**
+
+Three elevation schemes now exist:
+
+1. **Written region-wide:** DH-E1 0–350 m … DH-E6 2,300–2,900 m
+2. **Map region-wide terrain bands 1–8** (DH_05): Lower Foothills · Habitable Valley Basins ·
+   Highland Slopes/Quarry Shelves · Crownwall Alpine Heights · Ravines/Fractured · Upper
+   Passes/Summit · Drakefire Heated Scar · Southern Falls/Forest Transition
+3. **Per-district local five-band absolute keys**, all starting at a **900 m valley floor**:
+
+| District | Valley Floor | Lower Slopes | Mid Terraces | Upper Terraces | High Peaks |
+|---|---|---|---|---|---|
+| Highrock (DH_25) | 900–1,200 | 1,200–1,500 | 1,500–1,800 | 1,800–2,100 | 2,100+ |
+| Crown Summit (DH_55) | 900–1,200 | 1,200–1,600 | 1,600–2,100 | 2,100–2,600 | 2,600+ |
+
+**V-02 reported the Highrock map as 900–2,100 m against the bible's DH-E3 650–1,150 m. That is
+now explained: the maps use absolute altitude with the regional valley floor at ~900 m, while
+the written DH-E bands are region-relative from 0.** A ~+900 m offset reconciles the lower bands
+closely — bible DH-E1 0–350 m + 900 = 900–1,250 m versus the maps' Valley Floor 900–1,200 m —
+but **the offset does not cleanly extend to the summit**, so it is not a complete explanation.
+
+**Needed:** one ruling establishing which scheme is authoritative and what the regional datum
+is, covering all districts. This is not a per-map caption correction. It blocks Part D thermal
+calibration everywhere, since the Addendum's lapse-rate model consumes altitude directly.
+
+### C-41 — Dynamic events on approved maps versus the locked prohibition
+
+The regional rules ban "**dynamic rockfalls, road closures, movement-control weather**, wind
+knockback, snow traction changes, or unavoidable environmental stunlock."
+
+DH_14's Environment & Events legend and designer notes carry: **Flood-Affected Channels
+(Stonewater Rise)** with "Stonewater Rise alters channels seasonally — **lowland farms and
+crossings may flood**" · Stormwash Deposit Zones · **Fallsward Forage Bloom** · **Seasonal Herd
+Passage** · a **"Dynamic Event Zone"** legend class · Chill / Cold Water Caution. DH_05 also
+describes Drakefire as "a hostile hazard area with heat vents and **unstable terrain**."
+
+**Seasonal flooding that makes crossings impassable is a dynamic road closure.** The Chill /
+Cold Water entry is fine — it matches the Addendum's thermal model and removes no control.
+
+**Needed:** either approve a bounded seasonal-water system that never fully closes a mandatory
+crossing, or strike the flooding and Dynamic Event Zone from the maps.
+
+### C-42 — River Transport Route
+
+DH_06 defines a **River Transport Route** among hauling classes and advises "**River Transport
+is fastest for stone & ore.**" No written document describes river transport, boats, or rafts,
+and none of the Building bible's water pieces is a vessel. **Needed:** confirm whether river
+transport is an intended system or presentation only.
+
+### C-43 — Rotating salvage cache eligibility
+
+DH_56 and DH_25 define **Tier 3 caches with "5 Eligible / 1 Active"** and mark which is
+typically active. A rotating-eligibility loot system with server-side rotation state is a real
+mechanic with persistence implications, present in **no** written document and absent from the
+nine save layers.
+
+### C-44 — Fire Drake surface territory
+
+DH_06 draws **Fire Drake Territory as a surface region at Drakefire Hollow**, and DH_03 lists
+"Fire Drake — Beyond Drakefire Hollow." The written roster says Fire Drake is **interior-only**
+and specifically "never a Crown Summit surface population." Drakefire Hollow is not Crown
+Summit, so this may not violate the letter of the rule — but it contradicts "interior-only."
+
+---
+
 ## PART 4 — OPEN, HOUSEKEEPING
 
 | ID | Item |
@@ -183,7 +332,7 @@ blocking to a caption correction.
 | **C-16** | The Minotaur defaults to Guardian stance, the Cyclops to Self Defense — confirm this is a decision, not drift |
 | **C-17** | Five Rivers Confluence — region, sub-location, or geographic feature? Listed alongside seven regions but also appears as the Golden Plains subtitle |
 | **C-18** | Fire Drake / Ember Drake naming conflict, flagged unresolved in Master Blueprint Appendix E |
-| **C-31** | "Stonewind Arch" is named in DH §9 as the origin of the Highrock water corridor but appears in no map, atlas index, or other document. Confirm it is a real feature and register it before someone invents a second one |
+| ~~**C-31**~~ | ✅ **RESOLVED 2026-08-19.** Stonewind Arch is a real, drawn, labeled feature at Highrock's northwest on DH_25, with adjacent "Stonewind Steps." Not an invention |
 | **C-32** | The DH bible's §53 source inventory counts 65 references; the Visual Atlas Index catalogues 62 DH images. Reconcile |
 
 ---
@@ -195,7 +344,7 @@ depending on them is blocked or running on inference.
 
 | Document | Cited by | Consequence |
 |---|---|---|
-| **Surface Production Specification Parts 1–4** | DH bible's own authority hierarchy, at **rank 3** | Likely home of the undefined **T/D/E/P route classification legend** used by CM-R1…R9. Blocks correct route metadata for Crown Summit |
+| **Surface Production Specification Parts 1–4** | DH bible's own authority hierarchy, at **rank 3** | ⚠️ **Partly located.** Several DH maps are labeled **"Phase 2A Overlay"** and **"Phase 2D"** — they are pieces of this spec, embedded as overlay sheets rather than a separate document. **T and D are now decoded** from DH_05 and DH_06; **E** maps to per-district elevation keys; **P remains undecoded.** See `11_VISUAL_ATLAS_FINDINGS.md` §1. A written Parts 1–4 document may still exist |
 | ~~Global Building bible, Sheets 2–12~~ | — | ✅ **SUPPLIED 2026-08-19.** Complete, both parts. All 12 sheets, ~138 recipes, now transcribed in `10_BUILDING_REGISTRY.md`. P2-001, P2-003, and P3-005 are unblocked |
 | **Siege Weapons, Automated Defenses, Power, and Advanced Utility Design Bible** | The Global Building bible, as its next structure-system dependency | Partly superseded by the Addendum Part G |
 | **Crown Summit Build-Zone and PvP Exposure Detail Sheet** | DH-CR-012 | Missing approved visual. Written CM rules remain authoritative |
