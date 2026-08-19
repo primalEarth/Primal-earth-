@@ -50,6 +50,22 @@ production work. It is named rather than worked around silently.
 
 ---
 
+## Document set status — complete as of 2026-08-19
+
+Every global system bible, the regional bible, and the operational pack are now in the
+repository, with full text under `SourceDocuments/`. **The Global Building & Structure Design
+Bible arrived complete on 2026-08-19**, which closes the last blocking document gap: P2-001,
+P2-003, and P3-005 no longer depend on unsupplied recipes.
+
+**Still never supplied**, and each affects a specific later phase rather than the active one:
+Surface Production Specification Parts 1–4 (holds the CM route T/D/E/P legend, P6) · the Siege
+and Automated Defenses bible (partly superseded by Addendum Part G, P4+) · the Crown Summit
+Build-Zone and PvP visual (DH-CR-012, written rules govern) · the Implementation Pack's 26
+companion YAML files (content reproduced in its docx) · race bibles for the five unspecified
+races (C-05).
+
+---
+
 ## Immediate next steps, in order
 
 1. **Product owner reviews this commit** and the conflict register.
@@ -61,7 +77,9 @@ production work. It is named rather than worked around silently.
 5. **Confirm the UE5 project situation** — greenfield here, or an existing project elsewhere.
 6. **Decide C-25** — whether P1 gains tickets P1-009 through P1-012 for the Addendum's
    progression, combat, temperature, and armor systems.
-7. **Approve the P0 plan**, then execute P0-004 through P0-006 as far as this environment
+7. **Settle C-33 and C-35** before P2-005 — the Spike Barricade recipe disagreement and the
+   Addendum-only Reinforced Gate. Neither blocks earlier P2 tickets.
+8. **Approve the P0 plan**, then execute P0-004 through P0-006 as far as this environment
    allows.
 
 ---

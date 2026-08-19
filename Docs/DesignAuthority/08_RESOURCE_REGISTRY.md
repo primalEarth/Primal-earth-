@@ -328,16 +328,29 @@ invalid, visibly hazardous invalid.
 
 ## 11. Storage and logistics
 
-| Container | Slots | Weight capacity | Role |
-|---|---|---|---|
-| Small Storage Crate | 20 | 200 | Early personal or small-group storage |
-| Large Wooden Storage | 40 | 600 | Established base storage |
-| Reinforced Storage | 60 | 1,200 | Midgame protected storage |
-| Resource Vault | 100 | 3,000 | Large-clan bulk storage |
-| Creature Inventory | Species-dependent | Species-dependent | Combat, gathering, or hauling role |
-| Wagon or Cart | Configuration-dependent | High | Bulk structure and resource transport |
+| Container | Slots | Weight capacity | Recipe | Role |
+|---|---|---|---|---|
+| Small Storage Crate | 20 | 200 | 25 Wood + 10 Fiber | Early personal or small-group storage |
+| Large Wooden Storage | 40 | 600 | 60 Wood + 20 Fiber | Established base storage |
+| Reinforced Storage | 60 | 1,200 | 50 Wood + 12 RM + 15 Fiber | Midgame protected storage |
+| Resource Vault | 100 | 3,000 | 80 RM + 120 Stone + 20 BP | Large-clan bulk storage |
+| Creature Inventory | Species-dependent | Species-dependent | — | Combat, gathering, or hauling role |
+| Wagon or Cart | Configuration-dependent | High | — | Bulk structure and resource transport |
 
 A container rejects new items when **either** its slot count or weight capacity is reached.
+
+### Specialized storage — static weight reduction
+
+The carrier-reduction mechanic also applies to fixed containers, at lower rates than creatures.
+
+| Container | Recipe | Benefit | Restriction |
+|---|---|---|---|
+| **Mineral Storage Bin** | 50 Stone + 20 Wood + 6 RM | Up to **25%** weight reduction for Stone, Metal Ore, Coal, **Granite**, approved minerals | Only while items remain inside |
+| **Wood and Hardwood Rack** | 35 Wood + 10 Fiber | Up to **25%** weight reduction for Wood and Hardwood | No reduction for unrelated items |
+| **Preserving Container** | 40 Clay + 20 Wood + 8 Salt + 4 RM | Up to **50%** slower spoilage for meat, fish, herbs, berries, prepared foods | Requires Salt or later preservation fuel |
+| Resource Vault | see above | High capacity and structure health | **No** universal item-weight reduction; requires heavy floor support |
+
+Full recipes and placement validation in `10_BUILDING_REGISTRY.md` §16.
 
 **Players are not intended to be the best bulk transporter** — creatures, carts, and clan
 logistics move large volumes. Specialized carriers reduce the weight of selected resources by

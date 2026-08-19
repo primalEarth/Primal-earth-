@@ -86,11 +86,15 @@ the addendum's phase mapping is treated as aspirational.
 work after restart · permissions, repair, demolition, upgrade, pickup grace, and
 anti-duplication tests pass.
 
-> **P2-001 dependency:** the full building piece registry (door leaf as distinct from
-> doorframe, roof family, stair and railing variants, fences, the 13 Mountain Building Kit
-> pieces, temporary and utility structures) lives in **Global Building bible Sheets 2–12,
-> which have not been supplied.** Only ten core recipes across three tiers are available.
-> **Do not invent the missing costs.**
+> **P2 is now fully specified.** The Global Building bible arrived 2026-08-19 complete — all
+> twelve sheets, ~138 recipes — and is transcribed in `10_BUILDING_REGISTRY.md`. The door leaf,
+> the roof family, all four span-extending support members, fences, bridges, temporary and
+> utility structures, and all 13 Mountain Building Kit pieces now have costs. The bible's own
+> §20 production order maps cleanly onto P2-001 through P2-005.
+
+> **Two small recipe conflicts to settle before P2-005:** **C-33** Spike Barricade (Building
+> bible 20 W + 8 F vs Addendum 30 W + 12 F) and **C-35** the Reinforced Gate, which exists only
+> in the Addendum. Neither blocks P2-001 through P2-004.
 
 ---
 

@@ -42,7 +42,7 @@ the intent. Logged as part of C-25's family of pack/bible mismatches.
 | Master Game Vision & Production Authority Bible | v1.2 · Aug 2026 | **Active — umbrella authority** |
 | Global Resources, Harvesting & Early Crafting | **Rev 1.0 · July 29 2026** (Copy B) | **Active** — confirmed by product owner. But see **C-20**: authoritative only where it speaks |
 | Global Resources, Harvesting & Early Crafting | v1.0 · July 2026 (Copy A) | **Superseded for restated values; authoritative for numeric detail Copy B omits.** See **C-20** — this is a correction to the original "retain only for 3 items" classification |
-| Global Building & Structure Design Bible | v1.0 · July 2026 | **Active** — Sheets 2–12 not supplied |
+| Global Building & Structure Design Bible | v1.0 · July 2026 | **Active — complete.** All 12 sheets supplied 2026-08-19. Sheet 13 was canceled by the bible itself |
 | Primal Earth Gameplay Systems Addendum | Aug 2026 | **Active** — rank 3 global system spec. Does not override any bible |
 | DH Surface Gameplay & Implementation Bible | v1.1 · Aug 2026 | **Active** — see conflict **C-03** |
 | DH Claude Code Implementation Pack | v0.1 · Aug 2026 | **Active** — operational contract |

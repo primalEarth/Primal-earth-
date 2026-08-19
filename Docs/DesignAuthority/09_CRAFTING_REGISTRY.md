@@ -225,4 +225,24 @@ stations, pipes, crop plots.
 | **Fire fuel burn duration** | The campfire +12 insulation assumes a lit fire; burn time and fuel cost are unspecified |
 | **Fertilizer exact recipe** | Intentionally deferred to farming balance |
 | **Worldforged** | **Intentionally not craftable.** Its recipe depends on a future cross-region rare-material economy. **Do not invent a placeholder ingredient** |
-| **Full building piece registry** | See `10_BUILDING_REGISTRY.md` §7 — Global Building bible Sheets 2–12 were never supplied |
+
+## 13. Building, storage, and settlement recipes
+
+All structure, perimeter, bridge, mountain-kit, temporary, and settlement-utility recipes live
+in **`10_BUILDING_REGISTRY.md`** — roughly 138 entries across the twelve approved sheets. That
+includes several things a reader might look for here:
+
+| Looking for | Where |
+|---|---|
+| Storage containers — Large Wooden Storage, Reinforced Storage, Resource Vault, Mineral Storage Bin, Wood and Hardwood Rack, Preserving Container | `10` §16 |
+| Doors, gates, portcullis, drawbridge | `10` §11 |
+| Crop plots, wells, water tanks, rain collectors, feeding troughs, nesting platforms | `10` §16 |
+| Temporary shelters, tents, tether posts, Field Repair Station | `10` §15 |
+| Mountain Building Kit — all 13 pieces | `10` §13 |
+| Bridges, piers, docks, shoreline foundations | `10` §14 |
+| Granite Reinforcement Kit and its nine in-place upgrades | `10` §17 |
+
+**Five recipes appear in both bibles and are identical** — Bedroll, Campfire, Small Storage
+Crate, Drying Rack, Primitive Rain Collector. Verified, no conflict.
+
+**One recipe disagrees between bibles:** the Spike Barricade. See **C-33**.
