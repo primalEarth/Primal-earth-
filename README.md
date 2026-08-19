@@ -22,6 +22,7 @@ is in this repository — not in a chat log or a document on someone's desktop.
 | **About to implement anything** | [`Docs/DesignAuthority/07_CONFLICT_REGISTER.md`](Docs/DesignAuthority/07_CONFLICT_REGISTER.md) **first.** Several numbers that look settled are not |
 | **Wondering what state the work is in** | [`Docs/Implementation/CurrentMilestone.md`](Docs/Implementation/CurrentMilestone.md) |
 | **Wondering why something was decided** | [`Docs/Implementation/DecisionLog.md`](Docs/Implementation/DecisionLog.md) |
+| **Looking for a specific number or recipe** | `06` calibration · `08` resources · `09` recipes · `10` building. If it is in none of them, it may be deliberately undefined — check `07` §6 and **do not invent it** |
 
 ### Why `CLAUDE.md` matters
 
@@ -76,8 +77,11 @@ Docs/DesignAuthority/
   03_DWARVEN_HIGHLANDS.md          Envelope, districts, water, routes, boulders, entrances
   04_CREATURES_AND_COMPANIONS.md   Level model, balance law, five companions, races, roster
   05_TECHNICAL_ARCHITECTURE.md     Modules, classes, schemas, RPC, persistence, tags
-  06_CALIBRATION_AND_TUNING.md     Every locked and proposed number in one place
+  06_CALIBRATION_AND_TUNING.md     Movement, combat, temperature, progression, creature stats
   07_CONFLICT_REGISTER.md          Open conflicts — READ BEFORE IMPLEMENTING
+  08_RESOURCE_REGISTRY.md          Every item, node, respawn, storage, biome, server setting
+  09_CRAFTING_REGISTRY.md          Every recipe — tools, stations, metal, armor, explosives, siege
+  10_BUILDING_REGISTRY.md          Grid, piece recipes, support graph, upgrades, structure health
   DwarvenHighlandsAuthority.md     Regional authority record (P0-004)
   SourceDocuments/                 Full text of every source bible, searchable
 

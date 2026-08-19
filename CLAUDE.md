@@ -190,14 +190,25 @@ Docs/DesignAuthority/
   05_TECHNICAL_ARCHITECTURE.md               modules, classes, schemas, RPC, persistence
   06_CALIBRATION_AND_TUNING.md               every locked and proposed number
   07_CONFLICT_REGISTER.md                    open conflicts — READ BEFORE IMPLEMENTING
+  08_RESOURCE_REGISTRY.md                    every item, node, respawn, storage, biome value
+  09_CRAFTING_REGISTRY.md                    every recipe: tools, stations, metal, armor, siege
+  10_BUILDING_REGISTRY.md                    grid, piece recipes, support, upgrades, health
   DwarvenHighlandsAuthority.md               regional authority record (P0-004)
   SourceDocuments/                           full text of every source bible
 Docs/Implementation/
   CurrentMilestone.md                        active ticket and state
   DecisionLog.md                             every judgement call and why
+  PhaseTickets.md                            P0–P7 tickets and acceptance gates
+Docs/TestReports/                            milestone reports and test evidence
 Docs/AssetProvenance/AssetRegistry.yaml      license and source record for every asset
 tuning/resource_defaults.yaml                authoritative resource values
 ```
+
+**Looking for a specific number?** `06` has movement, combat, temperature, and creature
+stats. `08` has items, nodes, respawn, storage, and biome abundance. `09` has every recipe.
+`10` has building pieces and structure health. If a number is in none of them, check
+`07_CONFLICT_REGISTER.md` §6 — it may be deliberately undefined, in which case **do not
+invent it.**
 
 ---
 
