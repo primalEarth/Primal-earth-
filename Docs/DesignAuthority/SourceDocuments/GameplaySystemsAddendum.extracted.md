@@ -1,37 +1,35 @@
-PRIMAL EARTH Ã GAMEPLAY SYSTEMS ADDENDUM
+PRIMAL EARTH — GAMEPLAY SYSTEMS ADDENDUM
 For:
- Claude Code 
+Claude Code
 Companion to:
- 
 PRIMAL_EARTH_MASTER_HANDOFF.md
- 
 Compiled:
- August 2026
+August 2026
 0. WHAT THIS DOCUMENT IS
-The Master Handoff consolidates what the approved bibles 
+The Master Handoff consolidates what the approved bibles
 say
 . This document supplies what
-they 
+they
 do not contain
 .
 Six systems are named across the source bibles but were never given a single number: player
 progression and XP, weapon damage, armor, temperature thresholds, damage resistances, and
-siege. Three companion bibles define a Ãhard counterÃ that had no mechanical existence. Every
-Ãdeveloped playerÃ figure was unverifiable because no XP curve existed.
+siege. Three companion bibles define a “hard counter” that had no mechanical existence. Every
+“developed player” figure was unverifiable because no XP curve existed.
 All of it is derived from project-internal locked values
- Ã player health 100, stamina 100 with
+— player health 100, stamina 100 with
 12/s drain and 18/s regen, weight 100 with the locked 50/70/85/100/125% thresholds, the 3 m
 building grid, the locked tool-bias table, crafting costs, item weights, and the universal creature
-upgrade rates. No external balance tables were referenced, per Master Vision ÂS.0.4 and the
+upgrade rates. No external balance tables were referenced, per Master Vision §0.4 and the
 Master Blueprint originality policy.
 0.1 Authority position
-This document sits at 
+This document sits at
 rank 3
- in the Master Vision ÂS.0.1 stack Ã a global system specification. It
-does not override any existing bible. Where it appears to conflict with a source bible, 
+in the Master Vision §0.1 stack — a global system specification. It
+does not override any existing bible. Where it appears to conflict with a source bible,
 the bible
 wins and the conflict must be reported
-, per ÂS.0.2.
+, per §0.2.
 0.2 Status legend
 Marker
 Meaning
@@ -42,10 +40,10 @@ Derived and internally consistent, but not yet approved. Implement as data,
 expose in debug UI, do not treat as final.
 BLOCKED
 Cannot be implemented until a listed dependency is resolved.
-Every 
- value must ship as 
+Every
+value must ship as
 UDeveloperSettings
- or a Data Asset. 
+or a Data Asset.
 None may be hardcoded.
 0.3 Product-owner decisions on record
 Decision
@@ -53,42 +51,42 @@ Ruling
 Global Resources bible
 revision
 July 29 (Copy B) is authoritative.
- Cooked Meat, Preserved
+Cooked Meat, Preserved
 Meat, Metal Hammer restored as omissions
-30Â deg rotation step
+30° rotation step
 Legitimate.
- DH ÂS.15 is an incomplete enumeration; 30Â deg serves
+DH §15 is an incomplete enumeration; 30° serves
 triangle, radial, and hexagonal layouts
 World map variant
 Atlantean Isle is official. Worldscar is dead
 Blasting Powder as a new
 processed resource
- Approved
- Ã add to the locked registry
+Approved
+— add to the locked registry
 Offline raiding
- Permitted
- Ã structures are raidable regardless of owner
+Permitted
+— structures are raidable regardless of owner
 presence
 Siege Charge fuse
- 10 seconds
- (reduced from proposed 14)
+10 seconds
+(reduced from proposed 14)
 Dwarf cold resistance
 Not approved.
- Do not implement
-PART A Ã PLAYER PROGRESSION 
+Do not implement
+PART A — PLAYER PROGRESSION
 A.1 Level cap
 Player maximum level: 100
-, mirroring the creature cap. Players receive no 120 path Ã that
+, mirroring the creature cap. Players receive no 120 path — that
 remains a creature-specific reward for natural level-100 acquisition.
 An Apex companion at 120 is individually stronger than a maxed player. This is correct: the
-balance law requires that no companion 
+balance law requires that no companion
 replace a coordinated group
 , not that it be weaker than
 one person.
 A.2 XP curve
-XPToNextLevel(L) = 10 
+XPToNextLevel(L) = 10
 !
- L^1.8
+L^1.8
 Level
 Cumulative XP
 Hours at ~4,860 XP/hr
@@ -166,11 +164,11 @@ Temporary piece
 Passive survival
 2 per 30 s
 A.4 Stat investment
-1 point per level 
+1 point per level
 "
- 99 points total 
+99 points total
 "
- hard cap of 25 points in any single stat.
+hard cap of 25 points in any single stat.
 Stat
 Per point
 At 25 cap
@@ -194,13 +192,13 @@ Weight
 Melee Power
 +2%
 +50%
-Ã
+—
 !
 1.50
 Crafting Speed
 +3%
 +75%
-Ã
+—
 !
 1.75
 Oxygen
@@ -220,7 +218,7 @@ Water Efficiency
 floor 32%
 0.040/s
 min 0.012/s
-The 25-point cap forces every player across at least four stats. WeightÃs locked +10 stays
+The 25-point cap forces every player across at least four stats. Weight’s locked +10 stays
 marginally the most efficient point.
 A.5 Deliberately NOT investable
 Excluded
@@ -232,33 +230,33 @@ player speed makes disengagement impossible
 Temperature
 insulation
 Would destroy the armor tradeoff in Part D. Insulation comes from gear, shelter,
-fire, food, and companions Ã never from levels
+fire, food, and companions — never from levels
 A.6 Death, respec, sharing
 Rule
 Value
 Death
 No XP or level loss
- Ã the death bag is punishment enough
+— the death bag is punishment enough
 Respec
 Full redistribution at a Smithing Bench, material cost, real-time
 cooldown, server-configurable
 Group XP
-Allies within 50 m each receive 
+Allies within 50 m each receive
 100%
- of kill XP, no split
+of kill XP, no split
 Companion kill, player dealt
 damage
-Owner receives 
+Owner receives
 100%
 Companion solo kill, owner
 within 50 m
-Owner receives 
+Owner receives
 60%
 Companion solo kill, owner
 beyond 50 m
-Owner receives 
+Owner receives
 0%
-PART B Ã COMBAT 
+PART B — COMBAT
 B.1 Attack cadence and stamina
 Attack
 Wind-up
@@ -292,7 +290,7 @@ Sweep
 12
 Bow
 0.90 s
-Ã
+—
 0.50 s
 1.40 s
 5
@@ -302,11 +300,11 @@ Shield bash
 0.75 s
 1.20 s
 10
-100 stamina Ã 6 = ~16 light swings before empty. 
+100 stamina ÷ 6 = ~16 light swings before empty.
 Heavy attack = 1.85
 !
- damage
- at 1.8 s and
+damage
+at 1.8 s and
 14 stamina.
 B.2 Weapon damage
 Weapon
@@ -390,7 +388,7 @@ Metal Shield bash
 1.20 s
 10
 Tool-versus-weapon separation preserved:
- Metal Axe fights at 75% of a sword, Metal Pick at
+Metal Axe fights at 75% of a sword, Metal Pick at
 56%. No tool is the best weapon; no weapon is the best tool.
 B.3 Harvest damage and node health
 Tool
@@ -417,22 +415,22 @@ Fiber / berry / herb
 40
 Bone pile
 90
-Multiplied by the 
+Multiplied by the
 locked tool-bias table
 , not replacing it. Node size multipliers (0.55 / 1.00 /
-1.80 / 2.50) are already locked. The Dwarf mining bonus applies to 
+1.80 / 2.50) are already locked. The Dwarf mining bonus applies to
 yield only
 , never node
 damage.
 B.4 Fall damage and swim
-FallDamage = max(0, (fall_cm 
+FallDamage = max(0, (fall_cm
 "
- 300) / 10)
-Free below 3 m (one wall height) 
+300) / 10)
+Free below 3 m (one wall height)
 #
- ~30 at 6 m 
+~30 at 6 m
 #
- lethal above ~13 m.
+lethal above ~13 m.
 Swim 220 cm/s surface, 320 sprint, 16/s stamina, swim state above 150 cm depth, ford below
 120 cm.
 B.5 Movement degradation by weight band
@@ -443,7 +441,7 @@ Jump
 Stamina drain
 Eff. sprint
 Sprint distance
-0Ã50%
+0–50%
 1.00
 !
 1.00
@@ -453,7 +451,7 @@ full
 !
 650
 54.2 m
-50Ã70%
+50–70%
 0.92
 !
 0.90
@@ -464,7 +462,7 @@ full
 !
 585
 42.4 m
-70Ã85%
+70–85%
 0.80
 !
 0.75
@@ -475,33 +473,33 @@ full
 !
 488
 30.1 m
-85Ã100%
+85–100%
 0.60
 !
 none
 none
 1.60
 !
-Ã
-Ã
-100Ã125%
+—
+—
+100–125%
 0
 none
 none
-Ã
-Ã
-Ã
-At 100Ã125% implement as 
+—
+—
+—
+At 100–125% implement as
 movement-lock, not input-lock
- Ã inventory, crafting, transfer, and
+— inventory, crafting, transfer, and
 dropping remain available.
 B.6 Health regeneration
-0.5 HP/s while Food > 50, suppressed 5 s after damage and when Food 
+0.5 HP/s while Food > 50, suppressed 5 s after damage and when Food
 $
- 25 or Water 
+25 or Water
 $
- 25.
-PART C Ã ARMOR 
+25.
+PART C — ARMOR
 C.1 Slots and reduction
 Five slots. Fiber Clothing Set is retained unchanged as a one-piece starter garment occupying
 Chest and Legs.
@@ -513,11 +511,11 @@ Hands
 Feet
 Set
 Fiber Clothing
-Ã
+—
 5%
 3%
-Ã
-Ã
+—
+—
 8%
 Hide
 5%
@@ -534,10 +532,10 @@ Metal
 4%
 45%
 Hard cap on all combined sources: 75%.
- No separate movement penalty Ã the weight
+No separate movement penalty — the weight
 system already charges for heavy armor.
 C.2 Recipes
-Hide Ã Primitive Workbench
+Hide — Primitive Workbench
 Piece
 Recipe
 Weight
@@ -559,19 +557,19 @@ Hide Boots
 Set
 73 Hide + 49 Fiber + 11 Bone
 10.0
-Fur-Lined upgrade Ã applied in place, insulation only, no reduction change
- Cap 8 Fur 
+Fur-Lined upgrade — applied in place, insulation only, no reduction change
+Cap 8 Fur
 #
-Chest 16 
+Chest 16
 #
- Legs 12 
+Legs 12
 #
- Gloves 5 
+Gloves 5
 #
- Boots 6 = 
+Boots 6 =
 47 Fur
 , +1.5 weight total.
-Metal Ã Smithing Bench, no Binding Paste
+Metal — Smithing Bench, no Binding Paste
 Piece
 Recipe
 Weight
@@ -596,17 +594,17 @@ Set
 Durability: Hide 250, Metal 500 per piece. Hide repairs from inventory; Metal requires the
 Smithing Bench.
 49 Refined Metal = 98 Metal Ore = ~78 weight of raw ore.
- A full metal set is a genuine mid-
-game project, roughly six swordsÃ worth of metal.
+A full metal set is a genuine mid-
+game project, roughly six swords’ worth of metal.
 C.3 Two dead resources rescued
 Bone
- and 
+and
 Fur
- are both in the locked raw registry and appeared in 
+are both in the locked raw registry and appeared in
 zero recipes
- anywhere in the
+anywhere in the
 source documents. Bone now reinforces Hide armor; Fur drives the insulation line.
-PART D Ã TEMPERATURE AND EXPOSURE 
+PART D — TEMPERATURE AND EXPOSURE
 D.1 Formula and order of operations
 Raw = BiomeTemp + Weather + TimeOfDay + Wetness + WaterDepth + ThermalSource
 if (Raw < 10)        Effective = min(Raw + ColdInsulation + Shelter + Food, 10)
@@ -615,60 +613,56 @@ else                 Effective = Raw
 Insulation may never overshoot into the opposite condition. Negative heat insulation (metal)
 correctly raises effective temperature on the heat side.
 D.2 Biome temperature
-BiomeTemperatureC = SeaLevelBaseC 
+BiomeTemperatureC = SeaLevelBaseC
 "
- (AltitudeMeters / 1000) 
+(AltitudeMeters / 1000)
 !
- LapseRateC
+LapseRateC
 Dwarven Highlands: SeaLevelBaseC = 16.0, LapseRateC = 9.0
 Band
 Altitude
 Base temp
 DH-E1
-0Ã350 m
-16.0 
+0–350 m
+16.0
 %
- 12.9 Â degC
+12.9 °C
 DH-E2
-300Ã700 m
-13.3 
+300–700 m
+13.3
 %
- 9.7
+9.7
 DH-E3
-650Ã1,150 m
-10.2 
+650–1,150 m
+10.2
 %
- 5.6
+5.6
 DH-E4
-1,100Ã1,750 m
-6.1 
+1,100–1,750 m
+6.1
 %
- 0.3
+0.3
 DH-E5
-1,700Ã2,300 m
-0.7 
+1,700–2,300 m
+0.7
 %
- 
 "
 4.7
 DH-E6
-2,300Ã2,900 m
+2,300–2,900 m
 "
-4.7 
+4.7
 %
- 
 "
 10.1
- 
 Blocked by conflict V-02.
- The Highrock master map places Highrock at 900Ã2,100 m
-against the bibleÃs 650Ã1,150 m. Under this model that is the difference between a mild quarry
-and a near-freezing one. 
-This spec uses the bibleÃs bands.
+The Highrock master map places Highrock at 900–2,100 m
+against the bible’s 650–1,150 m. Under this model that is the difference between a mild quarry
+and a near-freezing one.
+This spec uses the bible’s bands.
 D.3 Modifiers
-Day cycle: 60 real minutes Ã 40 day, 20 night.
- 
- Proposed; no document specifies it.
+Day cycle: 60 real minutes — 40 day, 20 night.
+Proposed; no document specifies it.
 Phase
 Mod
 Weather
@@ -741,35 +735,32 @@ Crown Storm
 13
 Thermal venting
 +8
-Wetness decays Soaked 
+Wetness decays Soaked
 %
- Damp 
+Damp
 %
- Dry over ~90 s; ~25 s near fire.
+Dry over ~90 s; ~25 s near fire.
 Shelter and fire:
- enclosed structure +6 
+enclosed structure +6
 #
- roof only +3 
+roof only +3
 #
- campfire +12 (6 m) 
+campfire +12 (6 m)
 #
- Basic Forge +10 (6
-m) 
+Basic Forge +10 (6
+m)
 #
- Clay Cooking Pot +7 (4 m) 
+Clay Cooking Pot +7 (4 m)
 #
- torch +3 (self) 
+torch +3 (self)
 #
- 
 combined cap +18
- 
 #
- Cooked Meat +3 for 5
-min 
+Cooked Meat +3 for 5
+min
 #
- hot meal +6 for 8 min 
+hot meal +6 for 8 min
 #
- 
 Yeti Sheltering Fur +14, non-stacking, may lift at most 2
 stages.
 D.4 Insulation by armor
@@ -791,36 +782,35 @@ Metal
 #
 4
 D.5 Severity bands
-Comfort: 10 Â degC to 25 Â degC.
+Comfort: 10 °C to 25 °C.
 Effective
 Stage
 Stamina regen
 Food/Water drain
 Max stamina
 Health
-4 
+4
 %
- 10
+10
 Chilled
 "
 10%
 Food +10%
-Ã
-Ã
+—
+—
 "
-2 
+2
 %
- 4
+4
 Cold
 "
 25%
 Food +20%
-Ã
-Ã
+—
+—
 "
-10 
+10
 %
- 
 "
 2
 Severe Cold
@@ -831,7 +821,7 @@ Food +40%
 15%
 "
 0.15/s
-below 
+below
 "
 10
 Freezing
@@ -842,26 +832,26 @@ Food +60%
 30%
 #
 0.40/s
-25 
+25
 %
- 32
+32
 Warm
-Ã
+—
 Water +25%
-Ã
-Ã
-32 
+—
+—
+32
 %
- 40
+40
 Hot
 "
 20%
 Water +60%
-Ã
-Ã
-40 
+—
+—
+40
 %
- 50
+50
 Severe Heat
 "
 40%
@@ -879,83 +869,78 @@ Water +150%
 30%
 #
 0.50/s
-Time to death: Severe Cold 11.1 min 
+Time to death: Severe Cold 11.1 min
 #
- Freezing 4.2 min 
+Freezing 4.2 min
 #
- Severe Heat 8.3 min 
+Severe Heat 8.3 min
 #
- Scorching 3.3
+Scorching 3.3
 min.
 Response rate:
- body state approaches effective temperature at 2.0 Â degC/s. Stage entry requires
+body state approaches effective temperature at 2.0 °C/s. Stage entry requires
 5 s sustained. Stages step one at a time. Recovering from Freezing in a fire-warmed shelter
-takes ~12Ã15 s. 
+takes ~12–15 s.
 No stage removes player control.
-D.6 The core tension Ã Crown Summit at night, heavy snow, 1,900
+D.6 The core tension — Crown Summit at night, heavy snow, 1,900
 m
-Raw = 
+Raw =
 "
-20.1 Â degC
+20.1 °C
 Loadout
 Effective
 Stage
 Naked
 "
 20.1
-Freezing Ã dead in 4.2 min
+Freezing — dead in 4.2 min
 Hide
 "
 8.1
 Severe Cold
 Fur-Lined Hide
 1.9
-Cold Ã survivable
+Cold — survivable
 Metal armor
 #
 14.1
-Freezing Ã dead in 4.2 min
+Freezing — dead in 4.2 min
 Fur-Lined + Yeti aura
 10.0
 Comfortable
 The best combat armor in the game is a death sentence on the summit.
- A metal-armored
+A metal-armored
 raiding party attacking Crown Summit brings a Yeti, builds fires along the route, or dies to the
 mountain. This is why temperature insulation is not an investable stat.
-PART E Ã DAMAGE CHANNELS AND RESISTANCES 
+PART E — DAMAGE CHANNELS AND RESISTANCES
 E.1 Model
-Resistance is a 
+Resistance is a
 multiplier
 . Ceiling 2.50
 !
- 
 #
- floor 
+floor
 0.25
 !
- Ã nothing is ever immune.
+— nothing is ever immune.
 Final = BaseDamage
-      
 !
- ChannelResistance              // clamped 0.25 Ã 2.50
-      
+ChannelResistance              // clamped 0.25 – 2.50
 !
- (1 - ArmorReduction)           // physical: full value
-      
+(1 - ArmorReduction)           // physical: full value
 !
- (1 - ArmorReduction * 0.5)     // explosive: half value
-      
+(1 - ArmorReduction * 0.5)     // explosive: half value
 !
- RadiusFalloff                  // explosives only
+RadiusFalloff                  // explosives only
 Armor protects against physical fully, explosive at half, and nothing else.
- Metal plate does
-not stop a Fire Flask or a poison bite. 
-Full Metal set: fire resistance 
+Metal plate does
+not stop a Fire Flask or a poison bite.
+Full Metal set: fire resistance
 !
 1.15
- (partial 
+(partial
 !
-1.08) Ã
+1.08) —
 metal conducts, consistent with its negative heat insulation.
 E.2 Status effects
 Effect
@@ -967,36 +952,36 @@ Burn
 Fire
 4/s
 8 s
-Water 
+Water
 #
- Soaked 
+Soaked
 #
- expiry
+expiry
 Chill
 Cold
 2/s
 6 s
-Fire within 6 m 
+Fire within 6 m
 #
- shelter 
+shelter
 #
- expiry
+expiry
 Poison
 Poison
 3/s
 12 s
-Medicinal Herbs 
+Medicinal Herbs
 #
- expiry
+expiry
 Bleed
 Physical
 5/s
 5 s
-Any healing 
+Any healing
 #
- expiry
+expiry
 Diminishing returns:
- reapplying the same effect within 30 s grants 70% of the previous
+reapplying the same effect within 30 s grants 70% of the previous
 duration, compounding. This implements the locked CC rule without a separate immunity
 system.
 E.3 Creature resistances
@@ -1103,9 +1088,9 @@ Tree Ent
 0.60
 1.20
 The Dwarven Cave Bear intentionally has no exploitable weakness.
- The answer is
-preparation, terrain, ranged pressure, or a group Ã not a damage type.
-E.4 Troll fire rules Ã implementing the bible verbatim
+The answer is
+preparation, terrain, ranged pressure, or a group — not a damage type.
+E.4 Troll fire rules — implementing the bible verbatim
 Rule
 Value
 Fire resistance
@@ -1119,35 +1104,34 @@ Repeat application
 Post-extinguish window
 8 s at 0.50
 !
- fire resistance
+fire resistance
 Regeneration
 Fully suppressed while burning
-A Fire Flask deals 45 + 32 burn = 77 base 
+A Fire Flask deals 45 + 32 burn = 77 base
 %
- 
 169 against a Troll.
- Level-1 Troll (800 HP) falls to
+Level-1 Troll (800 HP) falls to
 ~5 flasks; level-100 (~1,080) to ~7. The post-extinguish window means continuous flask-
-dumping wastes half of them Ã spaced application beats spam.
+dumping wastes half of them — spaced application beats spam.
 Tree Ent, Rooted Stand:
- grants 
+grants
 !
 0.75 fire resistance while active (net 1.80
 !
 ), so rooting is a
 defensive choice rather than a death sentence.
-E.5 ExposureÃdamage interaction
-A target in 
-Severe Cold or Freezing takes 
+E.5 Exposure–damage interaction
+A target in
+Severe Cold or Freezing takes
 !
 1.25 cold-channel damage
-. A target in 
+. A target in
 Severe
-Heat or Scorching takes 
+Heat or Scorching takes
 !
 1.25 fire-channel damage.
 One direction only.
- Damage never pushes a target into an exposure stage, or a single attack
+Damage never pushes a target into an exposure stage, or a single attack
 would override a carefully built insulation loadout. Temperature exposure
 (
 UMRTemperatureComponent
@@ -1155,8 +1139,8 @@ UMRTemperatureComponent
 UMRStatusEffectComponent
 ) are separate
 systems.
-PART F Ã CREATURE AND COMPANION STATS 
-F.1 Wild creatures Ã level 1
+PART F — CREATURE AND COMPANION STATS
+F.1 Wild creatures — level 1
 Species
 Health
 !
@@ -1241,7 +1225,7 @@ Armored Ram
 260
 2.6
 !
-30 / 
+30 /
 55
 charge
 2.2 s
@@ -1266,7 +1250,7 @@ Cyclops (wild)
 150
 0.85
 !
-F.2 Companions Ã level 1
+F.2 Companions — level 1
 Companion
 Health
 !
@@ -1321,41 +1305,40 @@ Tree Ent
 0.70
 !
 F.3 Wild level scaling
-Wild creatures receive 
-(Level 
+Wild creatures receive
+(Level
 "
- 1)
- server-generated allocations using the 
+1)
+server-generated allocations using the
 locked universal
 upgrade rates
- Ã no separate formula. Practical multipliers at level 100: health-focused ~1.68
+— no separate formula. Practical multipliers at level 100: health-focused ~1.68
 !
 #
- balanced ~1.35
+balanced ~1.35
 !
- 
 #
- combat-focused ~1.20
+combat-focused ~1.20
 !
- health / ~1.45
+health / ~1.45
 !
- melee.
+melee.
 The movement speed hard cap of +10% is what keeps this sane
- Ã no creature ever
+— no creature ever
 becomes unescapable.
-F.4 Balance-law audit Ã Minotaur at level 100 (~1,090 HP)
+F.4 Balance-law audit — Minotaur at level 100 (~1,090 HP)
 Attacker
 Time
 One player, Metal Sword (~35 DPS)
 ~31 s
 Three players
 ~10 s
-Solo is possible with preparation and terrain; a group is comfortable. 
+Solo is possible with preparation and terrain; a group is comfortable.
 Submission Bond
-requires reducing it to ~20% health Ã ~872 damage over ~25 s while it returns 55 per swing.
+requires reducing it to ~20% health — ~872 damage over ~25 s while it returns 55 per swing.
 Difficulty comes from surviving the encounter, exactly as the bible specifies.
-PART G Ã STRUCTURES, SIEGE, AND EXPLOSIVES
-G.1 Structure health and resistance 
+PART G — STRUCTURES, SIEGE, AND EXPLOSIVES
+G.1 Structure health and resistance
 Tier
 Health
 Fire
@@ -1402,33 +1385,32 @@ Forged Metal
 0.70
 !
 Burn wood, blast stone, batter metal.
-G.2 Structure damage 
-Unarmed 1 
+G.2 Structure damage
+Unarmed 1
 #
- Stone tools 8 
+Stone tools 8
 #
- Metal weapons 12 
+Metal weapons 12
 #
- 
 Metal Hammer 40
-G.3 Blasting Powder 
- APPROVED
+G.3 Blasting Powder
+APPROVED
 Field
 Value
 Recipe
-3 Coal + 2 Salt + 1 Bindroot Sap 
+3 Coal + 2 Salt + 1 Bindroot Sap
 $
- 1
+1
 Station
 Mortar and Pestle
 Weight / Stack
 0.15 / 100
 Add to the locked registry as the fourth processed item alongside Refined Metal, Binding Paste,
-and Fertilizer. The July 29 Salt upgrade in the Dwarven Highlands (Limited 
+and Fertilizer. The July 29 Salt upgrade in the Dwarven Highlands (Limited
 %
- Common) is what
+Common) is what
 makes this economy viable in the first region.
-G.4 Explosives 
+G.4 Explosives
 Device
 Structure
 dmg
@@ -1492,9 +1474,9 @@ BPaste
 14.0
 Smoke
 Flask
-Ã
-Ã
-Ã
+—
+—
+—
 8 m,
 20 s
 Camp
@@ -1502,14 +1484,13 @@ Camp
 2 Coal +
 6 Fiber
 0.6
-Fire Flask burn: 8/s for 12 s to structures 
+Fire Flask burn: 8/s for 12 s to structures
 %
- 
 322 effective against Timber.
- Radius falloff linear
+Radius falloff linear
 to 40% at edge.
-G.5 Fuse and counterplay 
- APPROVED (Siege Charge)
+G.5 Fuse and counterplay
+APPROVED (Siege Charge)
 Device
 Placement
 Fuse
@@ -1527,13 +1508,13 @@ Siege Charge
 10 s
 140
 Device health was reduced from 200 to 140 alongside the shortened fuse. At 200 HP a
-defender needs 6.3 s of uninterrupted attacking inside a 10 s window Ã effectively
+defender needs 6.3 s of uninterrupted attacking inside a 10 s window — effectively
 uncontestable. At 140 it is 4.5 s attacking, leaving 5.5 s for reaction and travel.
 If raids feel uncontestable in playtest, lower device health further rather than extending
 the fuse.
 During the fuse the device is visible with a distinct silhouette, audible within 20 m, highlighted
-to the targeted structureÃs owning clan, and destructible by any damage source.
-G.6 Tier-matched breaching 
+to the targeted structure’s owning clan, and destructible by any damage source.
+G.6 Tier-matched breaching
 Timber 800
 Masonry 2,400
 Granite 3,000
@@ -1559,18 +1540,18 @@ Siege Charge
 1
 1
 Granite forces a second Demolition Charge
- Ã 2,600 
+— 2,600
 !
- 0.85 = 2,210 against 3,000 health. A
+0.85 = 2,210 against 3,000 health. A
 25% health increase doubles the raid cost. That is where the Granite Reinforcement Kit earns
 its price.
 Explosives are deliberately wasted on Timber.
- A Metal Hammer breaches it in ~24 s for free.
+A Metal Hammer breaches it in ~24 s for free.
 P3-008 can therefore pass on Timber bases with no explosive economy implemented.
 One Siege Charge = ~79 weight of raw materials
- (135 Coal, 90 Salt, 65 Bindroot, 30 Clay, 30
+(135 Coal, 90 Salt, 65 Bindroot, 30 Clay, 30
 Metal Ore) for a single wall. Raiding a metal base is an expedition.
-G.7 Siege engines 
+G.7 Siege engines
 Engine
 Damage
 Range
@@ -1588,7 +1569,7 @@ flat
 BPaste
 Catapult
 600 in 4 m
-40Ã120
+40–120
 m arc
 12 s
 1
@@ -1604,130 +1585,125 @@ large
 creature
 90 Hardwood + 35
 RM + 12 BPaste
-Ballista is anti-creature first Ã 6 bolts kill a level-100 Minotaur. Catapult cannot defend itself
+Ballista is anti-creature first — 6 bolts kill a level-100 Minotaur. Catapult cannot defend itself
 below 40 m and needs escorts. Battering Ram requires two players or a companion, making
 solo metal-tier raiding impractical.
 Cyclops Boulder Cast:
- 350 structure / 65 creature, kinetic, 35 m, 12 s cooldown, 1.8 s
-telegraphed wind-up, finite boulder ammunition. Seven casts to breach Masonry Ã a
+350 structure / 65 creature, kinetic, 35 m, 12 s cooldown, 1.8 s
+telegraphed wind-up, finite boulder ammunition. Seven casts to breach Masonry — a
 supporting asset, never a replacement for engines.
-G.8 Defense 
-Reinforced Gate (tier health 
+G.8 Defense
+Reinforced Gate (tier health
 !
-1.5, + 8 Binding Paste) 
+1.5, + 8 Binding Paste)
 #
- Arrow Slit (15 Stone + 4 BPaste) 
+Arrow Slit (15 Stone + 4 BPaste)
 #
- Spike
-Barricade (30 Wood + 12 Fiber, 25 damage + 40% slow for 2 s) 
+Spike
+Barricade (30 Wood + 12 Fiber, 25 damage + 40% slow for 2 s)
 #
- Ballista Emplacement.
+Ballista Emplacement.
 Automated turrets remain deferred to the Titan tier.
- Defense is manual-only.
-Intended loop: 
-companion defends 
+Defense is manual-only.
+Intended loop:
+companion defends
 $
- ballista counters companion 
+ballista counters companion
 $
- infantry escorts
+infantry escorts
 ballista.
-G.9 Protection Ã non-negotiable
-Explosives and siege may 
+G.9 Protection — non-negotiable
+Explosives and siege may
 never
- damage terrain, protected landmark boulders, terrain
-connectors, the six sealed entrance faÂades, any structure inside a 
+damage terrain, protected landmark boulders, terrain
+connectors, the six sealed entrance façades, any structure inside a
 Protection.*
- volume, or
+volume, or
 water bodies.
 Placement is rejected when inside a protected no-build volume, when the blast radius overlaps
-a protected spawn corridor, when targeting own-clan structures without 
+a protected spawn corridor, when targeting own-clan structures without
 CanDemolish
 , or when
 the placer is inside a spawn or transition corridor.
 Blast damage does not propagate through the support graph.
- A breach triggers normal
-support recalculation and the existing 3Ã5 s localized collapse warning. Explosives are another
+A breach triggers normal
+support recalculation and the existing 3–5 s localized collapse warning. Explosives are another
 damage source into that system, never a bypass.
-PART H Ã DH-VS1 UTILITY SPECIES 
+PART H — DH-VS1 UTILITY SPECIES
 Resolves conflict C-04.
- Full spec in 
+Full spec in
 DH_VS1_Utility_Role_GiantMountainGoat.md
 .
 VS1 roster:
- Mountain Hare (prey) 
+Mountain Hare (prey)
 #
- Mountain Wolf (predator) 
+Mountain Wolf (predator)
 #
- 
 Giant Mountain Goat (utility)
 Element
 Value
 Acquisition
 Trust taming
- Ã no tranquillisers exist in any document
+— no tranquillisers exist in any document
 Preferred food
-Berries 
+Berries
 #
- Medicinal Herbs 
+Medicinal Herbs
 #
- Fiber 
+Fiber
 #
- Seeds
+Seeds
 Offerings
-3 at level 1Ã24, rising to 6 at level 100
+3 at level 1–24, rising to 6 at level 100
 Alert radius
-12 m 
+12 m
 #
- Feeding cooldown 8 s 
+Feeding cooldown 8 s
 #
- Bond 4 s
+Bond 4 s
 Carrier
 reduction
-Stone, Metal Ore, Coal, Granite 
+Stone, Metal Ore, Coal, Granite
 40%
- 
 #
- Clay, Salt 
+Clay, Salt
 25%
- 
 #
- everything else 
+everything else
 0%
 Traversal
-Authored links only 
+Authored links only
 #
- DH-S3 at reduced speed 
+DH-S3 at reduced speed
 #
- 
 cannot traverse DH-S4
 Fall resistance
-Threshold raised 300 
+Threshold raised 300
 %
- 700 cm, 50% reduced scaling above
+700 cm, 50% reduced scaling above
 Default stance
 Flee
- Ã the only VS1 creature testing that stance
+— the only VS1 creature testing that stance
 Commands
 enabled
-Follow, Hold, Move to Marker, Return Home, Wander 
+Follow, Hold, Move to Marker, Return Home, Wander
 #
- 
 not
- Guard Structure
+Guard Structure
 or Patrol
 Trait points
-Accrue and persist; 
+Accrue and persist;
 no VS1 trait tree authored
 Apex
-Not authored; natural-100 Goat must report 
+Not authored; natural-100 Goat must report
 MaximumLevel = 120
- after
+after
 restart
 No species-specific component.
- If implementation requires a
+If implementation requires a
 UMRGiantMountainGoatComponent
-, the role has outgrown VS1 Ã stop and report.
-PART I Ã IMPLEMENTATION MAP
+, the role has outgrown VS1 — stop and report.
+PART I — IMPLEMENTATION MAP
 I.1 Settings classes
 Class
 Contents
@@ -1747,76 +1723,57 @@ UMRSwimSettings
 Swim speeds, depth thresholds
 I.2 Data assets
 DA_MRRegionThermalProfile
- 
 #
- 
 DA_MRWeatherThermalProfile
- 
 #
- 
 DA_MRShelterProfile
- 
 #
 DA_MRArmorInsulation
- 
 #
- 
 DA_MRArmorDefinition
- 
 #
- 
 DA_MRResistanceProfile
- 
 #
 DA_MRExplosiveDefinition
- 
 #
- 
 DA_MRSiegeEngineDefinition
- 
 #
 DA_MRStructureResistanceProfile
- 
 #
- 
 DA_MRXPSourceTable
- 
 #
 DA_MRCreature_GiantMountainGoat
- 
 #
- 
 DA_TamingProfile_GiantMountainGoat
 I.3 Gameplay tags
-XP.Source.Harvest 
+XP.Source.Harvest
 #
- .Craft 
+.Craft
 #
- .Build 
+.Build
 #
- .Kill 
+.Kill
 #
- .Tame 
+.Tame
 #
- .Explore 
+.Explore
 #
- .Passive
-Progression.Stat.Health 
+.Passive
+Progression.Stat.Health
 #
- .Stamina 
+.Stamina
 #
- .Weight 
+.Weight
 #
- .MeleePower 
+.MeleePower
 #
- .CraftingSpeed
-              
+.CraftingSpeed
 #
- .Oxygen 
+.Oxygen
 #
- .FoodEfficiency 
+.FoodEfficiency
 #
- .WaterEfficiency
+.WaterEfficiency
 I.4 Performance discipline
 No per-frame evaluation for any system in this document.
 System
@@ -1828,7 +1785,7 @@ Status effects
 (DoT)
 Subsystem-scheduled 1 s ticks, batched across all affected actors
 Explosive fuses
-Subsystem-scheduled, 
+Subsystem-scheduled,
 not per-device Tick
 Shelter
 detection
@@ -1840,158 +1797,157 @@ Single overlap query against structure pieces only, never a scene sweep
 I.5 Phase mapping
 Part
 Phase
-A Progression 
+A Progression
 #
- B Combat 
+B Combat
 #
- D
+D
 Temperature
 P1
 C Armor
 P1 recipes, P2 tuning
-G.1ÃG.2 Structure health and damage
+G.1–G.2 Structure health and damage
 P2
 E Resistances
-P2ÃP3
-F Creature stats 
+P2–P3
+F Creature stats
 #
- H Goat
+H Goat
 P3
-Damage.Channel.Physical 
+Damage.Channel.Physical
 #
- .Fire 
+.Fire
 #
- .Cold 
+.Cold
 #
- .Poison 
+.Poison
 #
- .Explosive 
+.Explosive
 #
- .Kinetic 
+.Kinetic
 #
- .Pressure
-Damage.Structure.Fire 
+.Pressure
+Damage.Structure.Fire
 #
- .Concussive 
+.Concussive
 #
- .Kinetic
-Status.Burn 
+.Kinetic
+Status.Burn
 #
- .Chill 
+.Chill
 #
- .Poison 
+.Poison
 #
- .Bleed 
+.Bleed
 #
- Status.Troll.PostExtinguish
-Exposure.Cold.Chilled 
+Status.Troll.PostExtinguish
+Exposure.Cold.Chilled
 #
- .Cold 
+.Cold
 #
- .Severe 
+.Severe
 #
- .Freezing
-Exposure.Heat.Warm 
+.Freezing
+Exposure.Heat.Warm
 #
- .Hot 
+.Hot
 #
- .Severe 
+.Severe
 #
- .Scorching
-Exposure.Wetness.Dry 
+.Scorching
+Exposure.Wetness.Dry
 #
- .Damp 
+.Damp
 #
- .Soaked
-Exposure.Shelter.None 
+.Soaked
+Exposure.Shelter.None
 #
- .Partial 
+.Partial
 #
- .Enclosed 
+.Enclosed
 #
- .Fire
-Siege.Device.FireFlask 
+.Fire
+Siege.Device.FireFlask
 #
- .BlastingCharge 
+.BlastingCharge
 #
- .DemolitionCharge 
+.DemolitionCharge
 #
- .SiegeCharge 
+.SiegeCharge
 #
- .SmokeFlask
-Siege.Engine.Ballista 
+.SmokeFlask
+Siege.Engine.Ballista
 #
- .Catapult 
+.Catapult
 #
- .BatteringRam
-Error.ProtectedZone 
+.BatteringRam
+Error.ProtectedZone
 #
- .NoDemolishPermission 
+.NoDemolishPermission
 #
- .BlastRadiusProtected
-G.3ÃG.9 Siege
+.BlastRadiusProtected
+G.3–G.9 Siege
 P4+
- Ã 
+—
 &
- 
 not required for P3-008
 , which passes on
 Timber
-PART J Ã CROSS-SYSTEM VERIFICATION
+PART J — CROSS-SYSTEM VERIFICATION
 These are the checks confirming the specs agree with each other. Re-run them after any tuning
 change.
 Check
 Result
 25 points Health = 300 HP
-Matches Combat Baseline ÃDeveloped (300 HP),
-Metal armor = 18 hits, 16.2 sÃ 
+Matches Combat Baseline “Developed (300 HP),
+Metal armor = 18 hits, 16.2 s”
 '
 Metal Sword 32 through 45% armor =
 17.6
-300 Ã 17.6 = 17.0 hits 
+300 ÷ 17.6 = 17.0 hits
 '
 Full Metal set 23 weight + sword +
 shield + pick = 36
-Player hits 50% weight threshold after ~35 Stone 
+Player hits 50% weight threshold after ~35 Stone
 '
 49 RM metal set = 98 Metal Ore = 78.4
 weight
-~1 Goat haul or 2 player trips 
+~1 Goat haul or 2 player trips
 '
 Siege Charge 79 weight raw for one wall
-Under base capacity 100 
+Under base capacity 100
 '
 Metal Hammer 40 vs Timber 800 = 20
 hits @ 1.2 s = 24 s
-P3-008 raid loop viable without explosives 
+P3-008 raid loop viable without explosives
 '
-Fire Flask 77 base 
+Fire Flask 77 base
 !
- Troll 2.20 = 169
-800 HP Troll Ã 169 = 4.7 flasks 
+Troll 2.20 = 169
+800 HP Troll ÷ 169 = 4.7 flasks
 '
-Minotaur L100 1,090 HP Ã 35 DPS = 31
+Minotaur L100 1,090 HP ÷ 35 DPS = 31
 s solo, 10 s for three
-Balance law satisfied 
+Balance law satisfied
 '
 Fur-Lined Hide 22 insulation at Crown
-Summit raw 
+Summit raw
 "
 20.1 = 1.9
-Cold stage, survivable 
+Cold stage, survivable
 '
 Metal 6 insulation at same location =
 "
 14.1
-Freezing, 4.2 min 
+Freezing, 4.2 min
 '
 Water 41.7 min vs 60 min day
-~1.4 drinks per day 
+~1.4 drinks per day
 '
 Food 66.7 min vs 60 min day
-~0.9 meals per day 
+~0.9 meals per day
 '
-PART K Ã OPEN DEPENDENCIES
+PART K — OPEN DEPENDENCIES
 #
 Item
 Blocks
@@ -1999,7 +1955,7 @@ Severity
 1
 Structure decay
 rates and timers
-Now critical Ã offline raiding is permitted, so decay is
+Now critical — offline raiding is permitted, so decay is
 the only pressure on abandoned bases
 High
 2
@@ -2007,10 +1963,10 @@ Fire spread
 between
 connected
 Timber
-Undecided. 
+Undecided.
 Recommendation: no spread in the first
 pass
- Ã spread could make Timber non-viable in PvP
+— spread could make Timber non-viable in PvP
 entirely
 High
 3
@@ -2085,38 +2041,38 @@ elevation conflict
 Blocks Part D calibration for Highrock and all of P4
 Blocking
 P4
-PART L Ã WHAT NOT TO DO
-Do not hardcode any 
- value.
- All must be 
+PART L — WHAT NOT TO DO
+Do not hardcode any
+value.
+All must be
 UDeveloperSettings
- or Data Assets, exposed
+or Data Assets, exposed
 in the P1-002 debug widget.
 Do not treat this document as overriding a source bible.
- It sits at rank 3 and yields to any
-conflict Ã report instead.
+It sits at rank 3 and yields to any
+conflict — report instead.
 Do not implement Part G siege for P3-008.
- That gate passes on Timber bases with a
+That gate passes on Timber bases with a
 Metal Hammer.
 Do not add temperature insulation as an investable stat.
- It would collapse the Crown
+It would collapse the Crown
 Summit design.
 Do not add investable movement speed.
- Creature speed is hard-capped at +10% for a
+Creature speed is hard-capped at +10% for a
 reason that applies more strongly to players.
 Do not create a parallel damage or resistance pipeline.
- Resistance is a lookup inside the
+Resistance is a lookup inside the
 existing damage calculation.
 Do not award XP from UI or client Blueprints.
- Server-authoritative through the existing
+Server-authoritative through the existing
 transaction path, per the locked rule.
 Do not tune individual XP source values to change pacing.
- Change the curve base;
+Change the curve base;
 sources are tuned relative to each other.
-Do not treat Ãfresh spawn 100 HPÃ as the typical player.
- It describes roughly the first
+Do not treat “fresh spawn 100 HP” as the typical player.
+It describes roughly the first
 twenty minutes.
 All values derived from project-internal locked values and geometry. No external balance tables
 referenced. Genre-standard mechanical patterns were used as structural reference, which the
 Master Game Blueprint explicitly permits; no protected expression was reproduced.
-Conflicts are reported, not resolved, per Master Vision Bible ÂS.0.2.
+Conflicts are reported, not resolved, per Master Vision Bible §0.2.

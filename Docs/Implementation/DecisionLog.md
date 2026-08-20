@@ -271,3 +271,84 @@ the deliverable. This is the easy case: no legacy conflicts, no reuse matrix to 
 with modules, plugins, and targets. **If that project exists somewhere unreachable — another
 repo, a workstation, Perforce — it must be identified before bootstrap**, or the structure
 built here will later need reconciling with it.
+
+---
+
+## D-013 — Re-extract the Gameplay Systems Addendum with MacRoman decoding
+
+**Date:** 2026-08-20 · **Status:** DONE, reversible
+
+**Question.** The committed `GameplaySystemsAddendum.extracted.md` contained 129 corrupted
+characters — `§` rendered as `ÂS.`, `°C` as `Â degC`, em dashes as `Ã`, curly quotes as `Ã`,
+`façades` as `faÂades`. The earlier extraction pipeline decoded the PDF's text strings as
+Latin-1 and an intermediate cleanup replaced some of the resulting glyphs with ASCII
+approximations, compounding the damage.
+
+**Decision.** Re-extract from the original PDF using the encoding the file actually declares.
+Every font in the document specifies `/Encoding /MacRomanEncoding`; decoding the unescaped string
+bytes as `mac_roman` produces correct text with **zero** replacement characters.
+
+**Verification before replacing the committed file.** Token-level comparison of old versus new:
+**all 1,111 numbers preserved identically**, and the only word-frequency difference is the five
+occurrences of the corrupt token `degc`, now correctly `°C`. No content was lost.
+
+**Why it mattered.** This file is the searchable canon for six systems that exist in no other
+document — progression, weapon damage, armour, temperature thresholds, resistances and siege.
+Temperature thresholds are stated in degrees Celsius, and every one of them was corrupted. A
+grep for `°C` returned nothing.
+
+**Reversal cost.** None. The original PDF is unchanged and the extraction is reproducible.
+
+---
+
+## D-014 — Commit the global bibles' embedded images as approved visual references
+
+**Date:** 2026-08-20 · **Status:** DONE, reversible
+
+**Question.** Only the DH Surface Bible's 61 images had ever been extracted. Five other documents
+carry images — Global Building Parts 1 and 2 (13), Global Resources (11), Master Vision (3) — none
+of which had been extracted or read. Should they be committed, given they total 67 MB?
+
+**Decision.** Commit all 27 at full resolution under `VisualAtlas/GlobalBuilding/`,
+`VisualAtlas/GlobalResources/` and `VisualAtlas/World/`, with descriptive filenames, and record
+their content in a new `12_APPROVED_SHEETS_FINDINGS.md`.
+
+**Why.** They are not decoration. The thirteen Global Building sheets are the approved
+piece-by-piece visual registry for the **entire** building system, and they carry dimensioned data
+that exists nowhere in writing — ramp angles (18°/26°/34°), gate clearances, span recommendations,
+specialized storage percentages, the Granite kit recipe, an eight-component damage model, and the
+support-state feedback colours. The Master Vision images are the authoritative world map. Leaving
+them inside `.docx` files meant nobody on the team could see them without opening Word, and no
+Claude session could read them at all.
+
+No image tooling (PIL, ImageMagick) exists in this environment, so recompression was not possible;
+full resolution was the only option. The repository grows to ~90 MB, which is unremarkable for a
+design-authority repo and well inside GitHub's limits.
+
+**Reversal cost.** Low. Deleting the directories loses nothing — the originals remain in the
+source `.docx` files, which the README already names as authoritative for embedded images.
+
+---
+
+## D-015 — Correct the second pass's "nothing structural" claim rather than quietly rewriting it
+
+**Date:** 2026-08-20 · **Status:** DONE
+
+**Question.** `11_VISUAL_ATLAS_FINDINGS.md` §9 previously asserted that the 33 unread sheets held
+"nothing structural — every taxonomy, legend, and scale in the atlas has now been captured from at
+least one sheet of each type," and recommended deferring them to their phases. Reading them showed
+that was wrong: they carry a five-category salvage system, terrain-grade and access-class scales,
+four incompatible elevation schemes, a six-event dynamic-environment panel, turret buffer
+distances, creature movement classes, footprints in metres and hectares, and the corpus's only
+region-scale bar.
+
+**Decision.** State the error explicitly in §9, name the faulty reasoning, and keep the corrected
+claim next to it — rather than silently replacing the sentence.
+
+**Why.** The register's value depends on being able to trust what it says has been checked. A
+reader who acted on "nothing structural" would have deferred sheets that gate P2 and P3 decisions.
+The reasoning error is worth recording too: the assumption was that a per-district variant of a
+characterised sheet type contains variant data. Two sheets of the same type routinely disagree —
+which is how C-63, C-68, C-72 and C-73 were found.
+
+**Reversal cost.** None.

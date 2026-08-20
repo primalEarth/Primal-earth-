@@ -1,6 +1,6 @@
 # CURRENT MILESTONE
 
-**Last updated:** 2026-08-18
+**Last updated:** 2026-08-20
 **Active phase:** P0 — Repository Audit and Bootstrap
 **Active ticket:** P0-001 — read-only repository audit *(finding recorded, plan pending
 approval)*
@@ -57,11 +57,29 @@ repository, with full text under `SourceDocuments/`. **The Global Building & Str
 Bible arrived complete on 2026-08-19**, which closes the last blocking document gap: P2-001,
 P2-003, and P3-005 no longer depend on unsupplied recipes.
 
+**All images in every supplied document have now been read.** The DH atlas's 62 files contain 60
+unique sheets (`DH_01`≡`DH_02`, `DH_03`≡`DH_48`), and all 60 have been read. The **other five
+documents also carried images that had never been extracted** — 13 Global Building sheets, 11
+Global Resources figures, and 3 Master Vision world maps, now committed under
+`VisualAtlas/GlobalBuilding/`, `GlobalResources/` and `World/` with findings in
+`12_APPROVED_SHEETS_FINDINGS.md`. The Gameplay Systems Addendum's 6 images are 40×40 decorative
+icons with no content, and the Implementation Pack has none.
+
+**The Addendum extraction has been corrected.** Its fonts declare MacRomanEncoding; the previous
+extraction decoded them as Latin-1, corrupting 129 characters including every temperature value in
+°C. Re-extracted with all 1,111 numbers verified preserved — see `DecisionLog.md` **D-013**.
+
 **The 62 DH visual atlas maps are now committed** to
 `Docs/DesignAuthority/VisualAtlas/DwarvenHighlands/`, and several are labeled **Phase 2A /
 Phase 2D** — they are pieces of the **Surface Production Specification** previously listed as
 missing. They carry production data absent from every written document. Extracted findings and
 the nine conflicts they raise are in `11_VISUAL_ATLAS_FINDINGS.md`.
+
+**C-05 is substantially narrowed.** The playable races are now named by two independent sources:
+the Global Building bible's exclusion list ("no Elven, Human, Orcish, Goblin, **Atlantean**, or
+general Dwarven cosmetic structure libraries") and the world map's Five Kingdoms legend. That gives
+**six playable races** — Dwarf plus five. The race bibles are still missing, but the roster is no
+longer unknown.
 
 **Still never supplied**, each affecting a later phase rather than the active one: a *written*
 Surface Production Specification Parts 1–4 (the overlays cover much of it; **P** in the route
@@ -92,7 +110,25 @@ race bibles for the five unspecified races (C-05).
    absolute elevation key with a 900 m valley floor while the written bands are 0–2,300 m
    region-relative. One ruling covers all districts; this also supersedes the earlier V-02
    recommendation.
-10. **Approve the P0 plan**, then execute P0-004 through P0-006 as far as this environment
+10. **Rule on C-53 before any building asset or blockout work** — the written spec says the
+    building module is **3 m**, and Approved Sheets 1, 2 and 4 print **4 m**. Three sources
+    confirm 3 m, so the written value governs; but the sheets are what an artist builds to, and a
+    kit authored at 4 m does not snap. This is now the highest-value ruling available alongside
+    C-20.
+11. **Freeze district and build-zone identifiers (C-73) before P0-005 creates gameplay tags** —
+    three districts have approved sheets that disagree about which letter names which zone. These
+    become Data Asset names and save keys. Cheap now, expensive later. Settle with C-24.
+12. **Rule on C-62 (elevation ceiling)** — approved sheets reach 2,600 m (Broken Crown) and
+    4,400 m (Crown Summit) against a written 0–2,300 m envelope. DH_52 supplies the convention
+    that reconciles the per-district keys ("heights are relative to Crownstep Lower Approaches
+    (0 m)"); the ceiling still needs a decision. Supersedes the elevation half of C-40.
+13. **Rule on C-59 (world map variant) and C-56 (magic)** — the Master Vision embeds **two**
+    world maps beside the words "this exact map is the approved global visual reference," differing
+    only in whether the north-east island is **Worldscar Isle** or **Atlantean Isle**. Since
+    Atlantean is a playable race, one variant deletes a race's homeland. C-56 asks whether player
+    magic exists at all, after "place archers, crossbowmen, or **mages** on battlements" appeared
+    on an approved sheet.
+14. **Approve the P0 plan**, then execute P0-004 through P0-006 as far as this environment
     allows.
 
 ---

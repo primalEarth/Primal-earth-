@@ -520,3 +520,361 @@ implications at the ~80-player target.
 
 **Needed:** confirm Lumen as the lighting path, or record it as concept-sheet art direction
 rather than a technical decision.
+
+---
+
+## PART 3D — RAISED BY THE THIRD ATLAS PASS AND THE GLOBAL-BIBLE SHEETS
+
+Source: the 31 previously unread DH atlas sheets (`11_VISUAL_ATLAS_FINDINGS.md` §10) and the 27
+approved images embedded in the Global Building bible, Global Resources bible, and Master Vision
+Bible, which had never been extracted (`12_APPROVED_SHEETS_FINDINGS.md`).
+
+### C-53 — The building grid: written 3 m versus approved sheets at 4 m
+
+**This is the most expensive discrepancy in the corpus.**
+
+`GlobalBuilding_v1.0_Part1` §3 gives the authoritative value: **square module 3 m × 3 m**, full
+wall 3 m × 3 m, half wall 3 m × 1.5 m, triangle module 3 m edge. Three independent sources
+confirm 3 m — that table, the Gameplay Systems Addendum ("derived from … the 3 m building grid"),
+and the Player Calibration Spec, whose companion-reach table is arithmetically consistent only at
+a 300 cm module.
+
+**Approved Sheets 1, 2 and 4 — embedded in that same document — print 4 m × 4 m** for the
+foundation, floor, ceiling and tier footprint, with a 2 m × 4 m half piece. Sheet 6 adds "all
+pieces snap on **1 m grid**."
+
+A 4 m module is 33% larger linearly and ~78% larger in area. If any mesh, blockout, or build-zone
+footprint is authored to the sheets, the whole modular kit is wrong and nothing snaps. The written
+rule governs under the visual authority rule, but the sheets are what an artist builds to.
+
+Sheet 2 also annotates the Triangle Foundation "Equilateral 45°/90°/45°", which is self-
+contradictory (equilateral is 60/60/60).
+
+**Needed:** confirm 3 m as the module, state whether 1 m is an approved sub-grid, and either
+re-issue Sheets 1/2/4/6 with corrected dimensions or stamp them "dimensions superseded by §3."
+
+### C-54 — Structural tiers: four or three, and where Forged Metal ends
+
+Sheet 1 shows **four** tiers — Timber → Masonry → Forged Metal → **Worldforged Reinforcement**.
+Sheets 2, 3 and 8 show **three**, and Sheet 2 labels Forged Metal the "**End tier**". DH-1 adds
+Granite-Reinforced Masonry between Masonry and Forged Metal, giving a five-step ladder overall.
+
+**Needed:** confirm the canonical tier ladder and whether Worldforged is a tier or a late-game
+reinforcement pass.
+
+### C-55 — Support states: four or three
+
+The written §4 table and Sheet 5 agree on **Stable / Braced / Stressed / Unsupported**. Sheet 9
+(Mountain Building Kit) prints **Stable / Stressed / Invalid** — three states, with "Invalid"
+replacing two. This is the state machine the P2 support graph implements and the player-facing
+preview feedback, so the mismatch is not cosmetic.
+
+**Needed:** confirm the four-state model and correct Sheet 9.
+
+### C-56 — "Mages" on an approved building sheet
+
+Sheet 8's design tips read "place archers, crossbowmen, or **mages** on battlements for superior
+range." No written document describes player magic, a caster role, or spell combat. The world
+map's own strapline names "shattered magic" as a setting element, which is not the same as a
+playable system.
+
+**Needed:** confirm whether player-facing magic exists at all. This is an identity-level question
+that touches combat, progression, crafting and armour.
+
+### C-57 — "Tribe" versus "clan"
+
+Sheet 12's access panel reads "Default Access: **Tribe** Members" and "Settings: All / **Tribe** /
+Allies / Private." Every written bible uses **clan**, and "tribe" is the term of art in the named
+fidelity reference — so this is an originality-policy issue as well as a consistency one.
+
+**Needed:** confirm "clan" everywhere and correct Sheet 12.
+
+### C-58 — Unrostered mounts in approved building art
+
+Sheets 6, 7, 8, 11 and 12 depict a **horse** (ridden, stabled, in camp) and a large **armoured
+rhinoceros-type beast** drawing a cart — the plausible referent for Sheet 6's "Large Mount / Cart
+~3.5 m at shoulder." Neither appears on the DH creature roster (DH_41, "approved roster only") nor
+in the companion list (Minotaur, Frostward Yeti, Cyclops, Troll, Tree Ent).
+
+These are global sheets, so a global mount roster may be unwritten rather than contradicted — but
+a clearance number depends on which animal it is.
+
+**Needed:** confirm the global mount and pack-animal roster, or restate Sheet 6's clearance
+against an approved species.
+
+### C-59 — Two approved world maps, one approval statement
+
+Master Vision §3 embeds **two** full-resolution world maps beside the text "**this exact map** is
+the approved global visual reference." They are identical except the north-east island:
+
+| Variant | Island |
+|---|---|
+| A | **Worldscar Isle — The Shattered Isle** |
+| B | **Atlantean Isle — The Sunken Ruins** |
+
+This is not cosmetic. `GlobalBuilding_v1.0_Part1` §1 lists the playable races as "Elven, Human,
+Orcish, Goblin, **Atlantean**, or general Dwarven" — **Atlantean is a playable race**, so Variant
+B names its homeland and Variant A deletes it. Variant B also keeps a real-world mythological
+name in a project with an explicit originality policy.
+
+**Needed:** designate one variant as the approved world map, and confirm whether the sixth
+playable race is "Atlantean" or is being renamed.
+
+### C-60 — "The Five Rivers Confluence" labels four rivers
+
+Both world-map variants carry the title "The Five Rivers Confluence" and the strapline "five
+great rivers … converge in the Golden Plains," but label only **four**: Crown River (Glacial
+Source), Stonewater River (Dwarven Lifeline), Elderflow River (Life of the Forest), Emberwash
+River (Geothermal Flow). No sheet names a fifth.
+
+**Needed:** name the fifth river or correct the title.
+
+### C-61 — Player reference height: 142 cm or 1.8 m
+
+The Player Calibration Spec derives every reach, arc and clearance figure from a **142 cm Dwarf**.
+Three approved sheets print a **1.8 m** human scale reference — Building Sheet 6 ("Player
+(average) 1.8 m"), Building Sheet 7 ("Player ~1.8 m"), and Resources Figure 1 (1.8 m figure beside
+the trees).
+
+A 27% difference in the reference body propagates into melee reach, gate clearance, stair rise,
+camera height and every "does it fit" judgement. Note also that Sheet 7's gate ladder (player
+~1.8 m, mounted rider ~2.5 m, cart ~3 m+, giant creature ~6 m+) is close to but not identical
+with `DA_DH_ClearanceProfile` (player ~2 m, pack beast ~2.5 m, freight cart ~4 m wide, large
+creature ~6 m+ tall).
+
+**Needed:** fix the reference height, and reconcile the two clearance ladders into one table.
+
+### C-62 — The playable elevation ceiling (extends C-40)
+
+C-40 established that district sheets use per-district elevation keys. The third pass adds the
+convention that reconciles them — DH_52 states "**heights are relative to Crownstep Lower
+Approaches (0 m)**," i.e. each sheet uses a local datum — and two ceilings that the written
+envelope cannot contain:
+
+- **Broken Crown (DH_52): Crown Peaks 2,600 m+**
+- **Crown Summit (DH_58): Protected Crown Peaks 3,850–4,400 m+**
+
+against a written playable elevation of **0–2,300 m**. Hammerfall (DH_43) meanwhile drops metres
+entirely for a qualitative six-band key, and Crownwall (DH_37) uses a 0–1,000 m relative scheme.
+
+**Needed:** approve the local-datum convention, and set one playable elevation ceiling. If 2,300 m
+stands, Crown Summit's bands need re-issuing.
+
+### C-63 — Slope classes and terrain grades
+
+**Slope:** four sheets (DH_22, DH_29, DH_52, DH_58) print Easy 0–15° / Moderate 15–30° / Hard
+30–50° / Near-Vertical 50°+. **DH_43 alone** prints Hard 30–**45**° / Very Hard **45**°+, and is
+the only sheet binding slope to buildability ("ideal for building … **not buildable**"). The
+threshold gates build-placement validation.
+
+**Terrain grade:** DH_21 gives a **four**-step guide (Level / Terraced / Sloped / Cliff); DH_51
+shows a **five**-pip "Terrain Grade / Foundation Difficulty" meter.
+
+**Needed:** one slope table with the unbuildable threshold stated, and one terrain-grade scale.
+DH_58's "slope affects build viability, traversal speed, and logistics cost" is a good basis.
+
+### C-64 — Material taxonomies that disagree, and one unregistered material
+
+**Granite is graded three ways:** plain "Granite" in the registry · **Standard / Dense / Rich**
+concentrations (DH_26, Highrock) · **Granite Bands G1–G4** (DH_49, Broken Crown).
+
+**"Dwarven alloy scrap"** appears as T4 salvage content (DH_40) with no registry entry.
+**Copper** and "rare metals" (DH_49) and **Storm Crystal** (DH_34, DH_50) extend C-36's list.
+DH_34 supplies an abundance vocabulary (Abundant / Rich Veins / Dense Seams / High Volume / Rare
+Finds / **Chance Node** / Sparse Exposure) and DH_49 a five-step intensity scale.
+
+**Needed:** one granite classification, a ruling on dwarven alloy, and C-36 extended with Copper
+and Storm Crystal.
+
+### C-65 — Seasonal cycles as a world system (extends C-41 and C-43)
+
+Seasonality appears on six sheets and is stated as a **rule** on DH_49: "Resources, salvage sites,
+and routes **reset on seasonal cycles**. Active-cache locations **rotate**."
+
+Also: seasonal water levels with a build constraint — DH_15's **Maximum Stonewater Rise** and the
+production note "**build terraces positioned above maximum seasonal rise**" · seasonal migration
+saddles (DH_35) · seasonal tarns, snowmelt and runoff channels (DH_52, DH_57, DH_58) · seasonal
+water sources (DH_49) · rotating maintenance caches with three named points (DH_40).
+
+DH_57 refers the reader to written material that does not exist: "**seasonal variation applies
+(see design docs)**."
+
+**Needed:** approve or strike a seasonal cycle system. If approved it needs persistence design
+(season state, cache rotation state, respawn interaction) and it must not close a mandatory
+crossing — see C-41. If struck, six approved sheets need amending.
+
+### C-66 — Hammerfall's dynamic-event panel (extends C-41)
+
+C-41 was raised from DH_14. DH_44 goes further and prints a titled "**Environment & Dynamic
+Events**" panel naming six events *with affected districts*: Hammerfall River Rise · Gorge
+Washdown · Industrial Stormwash · Foundry Venting · Maintenance Cache Rotation · Gorge Thermal
+Mist. DH_40 adds "gorge routes are hazardous — watch for **flash floods** and debris."
+
+Related machinery questions: DH_37 lists a "**Lift / Pack Elevator**" as a route icon, while
+DH_45 describes "**abandoned liftworks** … useful for salvage and repurposing." The abandoned
+static reading is consistent with the ban on active machinery; a functional route icon is not.
+
+**Needed:** rule on the six named events together with C-41, and confirm whether liftworks are
+static props or operable.
+
+### C-67 — Turrets, structure suppression, and siege equipment with no written bible
+
+The Siege and Automated Defenses bible was never supplied, yet approved sheets carry:
+
+- **Turret restriction buffers with distances** — DH_42: "**25 m** buffer from H-R7 route",
+  "**15 m** buffer from foundry route"; DH_21 marks turret restriction corridors without numbers.
+  These are the only turret figures in existence.
+- **Structure-suppression areas** — DH_40: "reduced structure / deployable effectiveness within
+  area." A building-effectiveness modifier zone bearing directly on the P2 placement validator.
+- **Named siege equipment** — DH_42: "**catapults, trebuchets, and rams** have clear
+  line-of-approach", plus "infantry and **cavalry** approaches."
+- **Protected spawn buffers** — DH_21 and DH_57 site spawn protection geographically.
+
+**Needed:** confirm whether turrets and automated defenses are in scope at all before P2-005, and
+if so whether the 15/25 m buffers are approved values or placeholders.
+
+### C-68 — Creature rarity is assigned three different ways (extends C-37)
+
+DH_41 is the strongest creature sheet in the atlas — an "**Approved Hammerfall Creature Roster**"
+of twelve species under "approved roster only — no unapproved species," which settles **Rock
+Lizard** and **Cyclops** as canon and confirms **Storm Roc** as external-only (upholding the
+earlier strike from C-37). But the rarity tiers disagree across sheets:
+
+| Species | DH_35 | DH_41 | DH_44 |
+|---|---|---|---|
+| Armored Ram | Common | **Rare** | — |
+| Rock Lizard | Common | Uncommon | — |
+| Giant Eagle | Scarce | Uncommon | **Rare** |
+| Dwarven Cave Bear | Uncommon | **Rare** | — |
+| Cyclops | Uncommon | roster only | **Rare** |
+
+DH_41 also writes "**Forest** Boar" where every other sheet says "**Forge** Boar."
+
+A time-of-day contradiction sits alongside it: DH_27 says activity rises "dawn/dusk/night" and
+"night and storm increase predator activity"; DH_41 says "Peak Dawn–Midday · Moderate
+Midday–Dusk · **Low Night**", and also names dawn as both peak activity and a "safest crossing
+window."
+
+**Needed:** one rarity table (DH_35's five-step taxonomy — Common / Uncommon / Scarce / Rare /
+External — is the best basis), the Forge/Forest Boar spelling, and one activity-by-time model.
+
+### C-69 — Boss-framework geography for two unapproved sites (escalates C-48)
+
+C-48 recorded a Crown Vault boss chamber on the **reference-only underground** map, and noted
+that "the surface spec states Crown Vault is **sealed — no boss chamber or mechanism**."
+
+**The surface sheets now contradict that directly.** DH_49, DH_50, DH_51 and DH_52 site: a
+**Vaultward Tribute Staging Terrace** · a **Crown Vault Plaza (Activation Zone)** with a
+**No-Build / Activation Perimeter** · **Vaultward Final Approach Routes** · a Crown Vault Gate ·
+"Crown Vault (carved into massif)" with six numbered approaches including a "Lower Tribute-Staging
+Terrace" · BC-F's role as "**Vault Preparation** / Forward Base" · and "no creatures camp at the
+Crown Vault Gate or plaza."
+
+Tribute staging plus an activation zone is the approved boss loop's first two steps, built — for a
+boss that is not approved, at a site the register does not mention.
+
+**Deepgate is equally sited** (DH_57, DH_58, DH_59): district CM4 "Deepgate Approach" · **Deepgate
+Main Portal** · **Deepgate Spawn-Free Buffer** · "To Deepgate **Interior** (Deep Mountain)" ·
+"carved directly into the massif with a broad freight approach and turning yard." Canon: "**No
+Deepgate boss.** Deepgate is a possible future candidate only."
+
+**Needed:** state whether Crown Vault and Deepgate are approved boss candidates. Nothing here
+authorizes interior or boss work; the surface façades and no-build perimeters are buildable now
+either way, and should be, since they are load-bearing for traffic flow.
+
+### C-70 — "Questing" and restoration unlocks on approved sheets (extends §8.13)
+
+**DH_27 prints the word "questing":** "Safer Pockets — lower activity zones ideal for travel,
+gathering, and **questing**." "No quests" is a locked rule *and* a literal pass condition in the
+content-validation test matrix.
+
+**DH_18 prints restoration unlocks:** "**restore aqueduct flow to unlock water systems**" and
+"**reopen roads to reestablish trade connectivity**."
+
+Both are probably generated-legend slippage and level-design intent respectively. Neither can be
+silently ignored on an approved sheet.
+
+**Needed:** strike "questing" from DH_27, and confirm whether aqueduct/road restoration is a
+player-facing world-state unlock or purely a description of the built environment.
+
+### C-71 — Is the Hammerfall Bridge the Great Drop Bridge?
+
+DH_45 describes the Hammerfall Bridge as "the **main crossing and trade route** between upper and
+lower levels" spanning the **Stonewater Drop**; DH_41 shows heavy traffic across it and treats it
+as the fastest major crossing. The locked rule for the **Great Drop Bridge** is "permanently
+lowered, static, non-operational world architecture."
+
+A permanently lowered static bridge can still be walked across, so these may be compatible — but
+no document states whether the two names denote the same structure.
+
+**Needed:** confirm whether Hammerfall Bridge and the Great Drop Bridge are one bridge.
+
+### C-72 — Region scale and remnant density
+
+**Scale.** DH_59 is the only sheet in the corpus with world- and region-level scale bars: World
+Map 0–1,000 km, **Dwarven Highlands 0–200 km**, Crown Summit inset 0–10 km. The written envelope
+is **~12 × 12 km** — a ~16× discrepancy. The written value governs; this is recorded because it
+is the only such statement and it is off by an order of magnitude.
+
+**Density.** DH_58 says Crown Summit is "approx. **10–20%** ruins/structures"; DH_59 says the same
+district is "**1–3% dwarven remnants**, localized maximum ~5% near Deepgate." Broken Crown is
+"**2–4%**" (DH_53) and Stonewater Ruins "**10–20%**" (DH_24). Two sheets disagree about one
+district by an order of magnitude. Extends C-45.
+
+**Needed:** confirm the region envelope is 12 × 12 km and correct DH_59's bar, and set one
+remnant-density figure per district.
+
+### C-73 — District and build-zone identifiers disagree across approved sheets
+
+| District | Disagreement | Majority |
+|---|---|---|
+| Highrock | DH_27: HQ-E = Crownstep Lower Bench, no HQ-F · DH_29 + DH_30: HQ-E = Ironvein Service Shelf, HQ-F = Crownstep Lower Bench | DH_29 + DH_30 |
+| Broken Crown | DH_51: BC-C = Crownshadow Terrace, BC-F = Vaultward Lower Terrace · DH_52 + DH_53: BC-C = Vaultward Lower Terrace, BC-F = Eastern Service Shelf | DH_52 + DH_53 |
+| DH-VS1 | DH_15 numbers build zones **1–8** · DH_13 + DH_14 letter them **A–H** | DH_13 + DH_14 |
+
+Crownwall district names also drift (C2 "Western Quarry Shelves" vs "Western Crownwall Shelves";
+C4 "Central Steps Plateau" vs "Central Crownwater Steps"; C5 "Eastern Traverse" vs "Eastern
+Crownwall Traverses"), and DH_15 shortens VS1 sub-district 1 to "Upper Headlands" from "Upper
+Stonewater Headlands."
+
+These identifiers become Data Asset names, gameplay tags and save-data keys.
+
+**Needed:** freeze one identifier set per district **before P0-005 creates gameplay tags.** Cheap
+now, expensive after save data references them.
+
+### C-74 — The superseded Resources copy holds an approved plate (extends C-20)
+
+C-20 records that the superseded Resources revision is the only source for eight numeric
+provisions. The image extraction adds a ninth item of a different kind: **CopyA (superseded)
+contains the "Dwarven Highlands — Harvestable Tree Species" approved plate; CopyB (authoritative)
+does not.** The two revisions are otherwise image-identical.
+
+Committed as `VisualAtlas/GlobalResources/GR_Fig01_DH_Harvestable_Tree_Species_COPYA_ONLY.png`.
+
+**Needed:** fold into the C-20 ruling — amend the authoritative revision to re-include the plate,
+or record CopyA as the visual source of record for tree species.
+
+### C-75 — Two approved figures are placeholders with visible generation artifacts
+
+Global Resources **Figure 8** (Primitive Tools and Weapons) and **Figure 11** (Basic Metal
+Crafting) are rendered in a flat cartoon UI style unlike every other plate in the corpus, and both
+have literal generation artifacts baked into the pixels — captions reading "`[cite: 1]`" and
+"`[cite: 13]`" — plus an empty slot in Figure 11. The bible itself concedes it next to Figure 11:
+"Written recipes above supersede any placeholder image text."
+
+Filenames carry `_PLACEHOLDER`. Per the placeholder rule these need named replacement tickets and
+may not survive the art gate for the milestone they represent.
+
+**Needed:** replacement tickets for both figures, and a check that no other approved image carries
+baked-in artifacts.
+
+### Recommended resolution — C-44 (Fire Drake surface territory)
+
+Not a new conflict but a resolution now available. C-44 noted DH_06 drawing Fire Drake territory
+on the surface against a written "interior-only" rule. **DH_50 states the written position
+explicitly and twice:** "**Fire Drake surface population: ZERO.** No Fire Drakes on the surface.
+Drakefire activity is subterranean only," and "no emergence." DH_57 repeats it.
+
+**Recommendation:** treat DH_06's territory band as the Drakefire-edge react zone (DH_50 defines
+one: "responds to interior sounds"), not a surface population, and close C-44 with the written
+rule intact.

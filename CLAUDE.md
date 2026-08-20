@@ -193,10 +193,14 @@ Docs/DesignAuthority/
   08_RESOURCE_REGISTRY.md                    every item, node, respawn, storage, biome value
   09_CRAFTING_REGISTRY.md                    every recipe: tools, stations, metal, armor, siege
   10_BUILDING_REGISTRY.md                    grid, piece recipes, support, upgrades, health
-  11_VISUAL_ATLAS_FINDINGS.md                spec content extracted from the 62 approved maps
+  11_VISUAL_ATLAS_FINDINGS.md                spec content from the 62 approved DH maps
+  12_APPROVED_SHEETS_FINDINGS.md             the 13 Building sheets, 11 Resource figures, world map
   DwarvenHighlandsAuthority.md               regional authority record (P0-004)
   SourceDocuments/                           full text of every source bible
   VisualAtlas/DwarvenHighlands/              all 62 approved DH maps, DH_01 … DH_62
+  VisualAtlas/GlobalBuilding/                approved Building Sheets 1–12 and DH-1
+  VisualAtlas/GlobalResources/               approved Resource Figures 1–11
+  VisualAtlas/World/                         the authoritative world map, two variants
 Docs/Implementation/
   CurrentMilestone.md                        active ticket and state
   DecisionLog.md                             every judgement call and why
@@ -208,7 +212,7 @@ tuning/resource_defaults.yaml                authoritative resource values
 
 **Looking for a specific number?** `06` has movement, combat, temperature, and creature
 stats. `08` has items, nodes, respawn, storage, and biome abundance. `09` has every recipe.
-`10` has building pieces and structure health. **`11` has what only the maps know** — travel
+`10` has building pieces and structure health. **`11` and `12` have what only the images know** — travel
 slope classes, danger bands, entrance clearances, VS1 build zones and crossings. If a number is
 in none of them, check `07_CONFLICT_REGISTER.md` §6 — it may be deliberately undefined, in which
 case **do not invent it.**

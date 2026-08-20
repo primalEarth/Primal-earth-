@@ -23,7 +23,7 @@ is in this repository — not in a chat log or a document on someone's desktop.
 | **Wondering what state the work is in** | [`Docs/Implementation/CurrentMilestone.md`](Docs/Implementation/CurrentMilestone.md) |
 | **Wondering why something was decided** | [`Docs/Implementation/DecisionLog.md`](Docs/Implementation/DecisionLog.md) |
 | **Picking up this project cold, with no chat history** | [`Docs/HANDOFF_MASTER.md`](Docs/HANDOFF_MASTER.md) — the full record of what was analysed, what was decided, and what is still unruled |
-| **Looking for a specific number or recipe** | `06` calibration · `08` resources · `09` recipes · `10` building · `11` map-only data. If it is in none of them, it may be deliberately undefined — check `07` §6 and **do not invent it** |
+| **Looking for a specific number or recipe** | `06` calibration · `08` resources · `09` recipes · `10` building · `11` DH map-only data · `12` sheet-only data. If it is in none of them, it may be deliberately undefined — check `07` §6 and **do not invent it** |
 
 ### Why `CLAUDE.md` matters
 
@@ -83,10 +83,14 @@ Docs/DesignAuthority/
   08_RESOURCE_REGISTRY.md          Every item, node, respawn, storage, biome, server setting
   09_CRAFTING_REGISTRY.md          Every recipe — tools, stations, metal, armor, explosives, siege
   10_BUILDING_REGISTRY.md          Grid, piece recipes, support graph, upgrades, structure health
-  11_VISUAL_ATLAS_FINDINGS.md      Spec content extracted from the 62 approved maps
+  11_VISUAL_ATLAS_FINDINGS.md      Spec content from the 62 approved DH maps
+  12_APPROVED_SHEETS_FINDINGS.md   The 13 Building sheets, 11 Resource figures, the world map
   DwarvenHighlandsAuthority.md     Regional authority record (P0-004)
   SourceDocuments/                 Full text of every source bible, searchable
   VisualAtlas/DwarvenHighlands/    All 62 approved DH maps, DH_01 … DH_62
+  VisualAtlas/GlobalBuilding/      Approved Building Sheets 1–12 and DH-1
+  VisualAtlas/GlobalResources/     Approved Resource Figures 1–11
+  VisualAtlas/World/               The authoritative world map, both approved variants
 
 Docs/Implementation/
   CurrentMilestone.md              Active phase, ticket, blockers, next steps

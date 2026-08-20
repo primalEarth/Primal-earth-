@@ -196,7 +196,9 @@ Mid-Highlands · P6 Upper Highlands · P7 Full Surface Beta.
 
 ## PART 4 — WHAT THE ATLAS TURNED OUT TO CONTAIN
 
-Full detail: `11_VISUAL_ATLAS_FINDINGS.md`. **29 of 62 maps read in detail** — every distinct
+Full detail: `11_VISUAL_ATLAS_FINDINGS.md` §1–§8. **Superseded in part — all 60 unique sheets
+have since been read; see PART 12.** At the time this section was written, 29 of 62 files had been
+read in detail — every distinct
 sheet type, all seven district masters, all three regional atlases, both resource concept sheets,
 six architectural concept sheets, the façade collection, the underground map. The 33 unread are
 per-district variants of characterised types plus three atmosphere pieces; §9 of that document
@@ -511,7 +513,7 @@ Docs/
     04_CREATURES_AND_COMPANIONS  Level model, balance law, five companions, races, roster, the Goat
     05_TECHNICAL_ARCHITECTURE.md Modules, classes, schemas, RPC, persistence, tags, anti-dupe, tests
     06_CALIBRATION_AND_TUNING.md Movement, progression, combat, armor, temperature, resistances, siege
-    07_CONFLICT_REGISTER.md      All 52 conflicts — READ BEFORE IMPLEMENTING
+    07_CONFLICT_REGISTER.md      All 75 conflicts — READ BEFORE IMPLEMENTING
     08_RESOURCE_REGISTRY.md      Items, nodes, trees, respawn, water, storage, biome matrix, server settings
     09_CRAFTING_REGISTRY.md      Every recipe in the project
     10_BUILDING_REGISTRY.md      Grid, ~138 piece recipes, support, upgrades, structure health
@@ -519,7 +521,11 @@ Docs/
     DwarvenHighlandsAuthority.md Regional authority record (P0-004)
 
     SourceDocuments/             Full searchable text of all 10 supplied documents
-    VisualAtlas/DwarvenHighlands/ All 62 approved maps, DH_01 … DH_62
+    VisualAtlas/DwarvenHighlands/ All 62 approved DH maps (60 unique), DH_01 … DH_62
+    VisualAtlas/GlobalBuilding/   Approved Building Sheets 1–12 and DH-1
+    VisualAtlas/GlobalResources/  Approved Resource Figures 1–11
+    VisualAtlas/World/            The authoritative world map, two approved variants
+    12_APPROVED_SHEETS_FINDINGS.md  What those 27 images contain
 
   Implementation/
     CurrentMilestone.md          Active phase, ticket, blockers, next steps
@@ -577,6 +583,168 @@ Content is correct; two labels are not. `11_VISUAL_ATLAS_FINDINGS.md` records ac
 
 ---
 
-*Compiled from ten source documents and 62 approved visual references. All conflicts reported,
+## PART 12 — THIRD PASS: THE REST OF THE ATLAS, AND THE IMAGES NOBODY HAD OPENED
+
+Added 2026-08-20. Two jobs: read the atlas sheets still outstanding, then go back through every
+supplied document — text and images — looking for anything the earlier handoffs missed.
+
+### 12.1 The biggest miss was not in the atlas at all
+
+The first two passes treated "the images" as meaning the DH Surface Bible's 61 embedded pictures.
+**Five other documents also carry images, and none had ever been extracted:**
+
+| Document | Images | What they turned out to be |
+|---|---|---|
+| Global Building Part 1 | 6 | **Approved Sheets 1–6** — the visual piece registry for the building system |
+| Global Building Part 2 | 7 | **Approved Sheets 7–12 + DH-1** Granite Reinforcement Kit |
+| Global Resources (CopyA) | 11 | **Approved Figures 1–11** — nodes, materials, tools, costs |
+| Global Resources (CopyB) | 10 | subset of CopyA — no unique images |
+| Master Vision v1.2 | 3 | **the authoritative world map**, in two variants |
+| Gameplay Systems Addendum (PDF) | 6 | 40 × 40 px decorative icons — no content |
+| Implementation Pack | 0 | none |
+
+**27 unique images, all now read and committed**, with findings in
+`12_APPROVED_SHEETS_FINDINGS.md`. These are the "global building sheets" referred to in the
+original request. They are not decoration: they carry ramp angles, gate clearances, span tables,
+storage percentages, a component damage model, the Granite kit recipe, and the support-state
+feedback colours — much of it dimensioned data that appears nowhere in writing.
+
+### 12.2 The single most expensive discrepancy in the whole corpus — C-53
+
+`GlobalBuilding_v1.0_Part1` §3 states the authoritative building module: **3 m × 3 m**.
+**Approved Sheets 1, 2 and 4 — embedded in that same document — print 4 m × 4 m.**
+
+Three independent sources confirm 3 m: that table, the Gameplay Systems Addendum ("derived from …
+the 3 m building grid"), and the Player Calibration Spec, whose companion-reach table is
+arithmetically consistent only at a 300 cm module (600 cm = "2 modules", 480 cm = "1.6 modules").
+So the written value governs. But the sheets are what an artist builds to, and a kit authored at
+4 m is 33% oversized in every dimension and will not snap to anything.
+
+**If one ruling gets made from this pass, make it this one.**
+
+### 12.3 The world map is approved twice, differently
+
+Master Vision §3 embeds **two** full-resolution world maps beside the sentence "**this exact map**
+is the approved global visual reference for Primal Earth." They are identical label-for-label
+except the north-east island:
+
+- Variant A — **Worldscar Isle — The Shattered Isle**
+- Variant B — **Atlantean Isle — The Sunken Ruins**
+
+That matters because the Global Building bible names the playable races: "no Elven, Human, Orcish,
+Goblin, **Atlantean**, or general Dwarven cosmetic structure libraries." **Atlantean is a playable
+race** — Variant A deletes its homeland from the map; Variant B keeps a real-world mythological
+name in a project with an explicit originality policy. Logged as C-59.
+
+**Useful side effect:** the authoritative map settles the world-label disagreements among the four
+DH locator sheets by authority rather than by vote. DH_30 reproduces it faithfully; DH_23, DH_53
+and DH_59 have drifted. Crown Mesa is **High Command Keep**, the Broken Arena is **Minotaur
+Labyrinth Below**, Titan's Road is the **Ancient Trade Way**, Aurora Temple is **Aurora's Light**.
+
+**And C-05 is largely answered.** The five non-Dwarf playable races are Elves, Humans, Orcs,
+Goblins and Atlanteans — six races total, named by two independent sources. The bibles are still
+missing; the roster is no longer unknown.
+
+### 12.4 The corrected Addendum extraction
+
+The committed extraction of the Gameplay Systems Addendum had **129 corrupted characters**: `§`
+appeared as `ÂS.`, `°C` as `Â degC`, em dashes and curly quotes as `Ã`, `façades` as `faÂades`.
+Every font in the PDF declares `/Encoding /MacRomanEncoding`; the original extraction decoded them
+as Latin-1.
+
+Re-extracted with the correct codec. **Zero replacement characters, all 1,111 numbers verified
+preserved**, the only delta being the five corrupt `degC` tokens now reading `°C`. This mattered
+because the Addendum is the sole source for six systems — progression, weapon damage, armour,
+temperature thresholds, resistances, siege — and every temperature threshold is stated in °C. A
+grep for `°C` had been returning nothing. See `DecisionLog.md` D-013.
+
+### 12.5 What the 31 remaining atlas sheets contained
+
+The second pass said they held "nothing structural." **That was wrong**, and `11 §9` now says so
+explicitly. What was actually in them:
+
+- **Four incompatible elevation schemes** — and the key that reconciles them. DH_52 states
+  "heights are relative to Crownstep Lower Approaches (0 m)": each district sheet uses its own
+  local datum. That resolves the shape of C-40. It does not fix the ceiling — Broken Crown reaches
+  2,600 m and Crown Summit 4,400 m against a written 0–2,300 m envelope (C-62).
+- **A five-category salvage system with tier contents** — Civic / Industrial / Crafting / Freight /
+  Rooftop, T1–T4, where T4 is "rare silver scrap, **dwarven alloy scrap**" (an unregistered
+  material). Broken Crown splits T3 by eligibility.
+- **Seasonal cycles as a stated rule** — "resources, salvage sites, and routes reset on seasonal
+  cycles; active-cache locations rotate," across six sheets, plus a build constraint ("build
+  terraces above maximum seasonal rise") and a reference to design docs that do not exist (C-65).
+- **A six-event dynamic-environment panel** with affected districts, plus "watch for flash floods"
+  — squarely against the ban on dynamic road closures (C-66).
+- **The only turret numbers in existence** — 15 m and 25 m route buffers — for a system whose
+  bible was never supplied, alongside "structure-suppression areas" that reduce deployable
+  effectiveness, and named siege equipment (catapults, trebuchets, rams, cavalry) (C-67).
+- **The approved creature roster** (DH_41, "approved roster only — no unapproved species"), which
+  settles Rock Lizard and Cyclops as canon and confirms Storm Roc as external-only — but **three
+  sheets assign rarity three different ways** (C-68).
+- **Boss-framework geography for two unapproved sites** — Crown Vault has a tribute staging
+  terrace, an activation plaza and a no-build activation perimeter; Deepgate has a main portal, an
+  approach district and a spawn-free buffer. Canon says no specific boss is approved and Deepgate
+  is "a possible future candidate only" (C-69).
+- **Build-zone footprints in real units** — metres at Stonewater Ruins, hectares at Broken Crown
+  (BC-D is 18.7 ha).
+- **The word "questing" printed on an approved sheet** (DH_27), against a locked prohibition that
+  is a literal pass condition (C-70).
+- **The corpus's only region-scale bar** — DH_59 puts the Dwarven Highlands at 0–200 km against a
+  written ~12 × 12 km envelope, a ~16× discrepancy (C-72).
+- **Three build-zone letter conflicts** across Highrock, Broken Crown and DH-VS1 — the identifiers
+  that become Data Asset names and save keys (C-73).
+
+Two species are deliberately absent rather than missing, which is good design: **Fire Drake**
+("surface population: ZERO, no emergence") and **Yeti** ("signs only, beyond CM5"). The Fire Drake
+statement also supplies the resolution for the older C-44.
+
+### 12.6 What the text re-pass found
+
+The written text had been mined well. Systematic term-by-term checking confirmed the building
+spine (3 m module, snap modes, socket families, four support states, 3–5 s collapse window, span
+extension math), the calibration spec (attack arcs, companion reach, swim proposals), and the
+resource and crafting registries are all faithfully represented in the derived docs. Figures 9 and
+10's printed costs match the written recipes exactly.
+
+Three text-side findings did come out of it:
+
+1. **Atlantean is a playable race** (§12.3) — one line in the Global Building bible that answers
+   most of C-05.
+2. **The Player Calibration Spec's reference body is a 142 cm Dwarf**, while three approved sheets
+   print a **1.8 m** human scale figure. Every reach, clearance and stair-rise judgement depends on
+   which is right (C-61).
+3. **The superseded Resources copy holds an approved plate the authoritative one dropped** — the
+   DH harvestable-tree species figure. A second instance of the C-20 pattern (C-74).
+
+Also flagged: **two approved Resource figures are placeholders with generation artifacts baked
+into the pixels** — captions reading "`[cite: 1]`" and "`[cite: 13]`", plus an empty slot. They
+now carry `_PLACEHOLDER` in their filenames and need replacement tickets (C-75).
+
+### 12.7 Where the register stands
+
+**75 conflicts.** C-53 through C-75 are new, in `07_CONFLICT_REGISTER.md` PART 3D. The ones that
+gate work, in order:
+
+| Ruling | Gates | Why now |
+|---|---|---|
+| **C-53** grid 3 m vs 4 m | any building asset or blockout | a kit authored at 4 m does not snap |
+| **C-20** tool-bias table | P1-005 | the only source is the superseded revision |
+| **C-73** zone identifiers | P0-005 gameplay tags | becomes save-data keys |
+| **C-24** Upper Ember namespace | P0-005 gameplay tags | same reason |
+| **C-36 / C-64** unregistered resources | P3-006 | cannot place distribution without them |
+| **C-62** elevation ceiling | thermal calibration, terrain | 4,400 m vs a 2,300 m envelope |
+| **C-59** world map variant | world canon, race roster | one variant deletes a race's homeland |
+| **C-56** does magic exist | combat, progression, crafting | identity-level, cheap to answer |
+
+### 12.8 Coverage, stated plainly
+
+**Every image in every document supplied to date has now been read** — 60 unique DH atlas sheets
+plus 27 in the global bibles, 87 in total. Every source document's text has been extracted, and the
+one corrupted extraction has been repaired and verified. Nothing is outstanding on the reading
+side; what remains outstanding is rulings.
+
+---
+
+*Compiled from ten source documents and 87 approved visual references. All conflicts reported,
 not resolved, per Master Vision §0.2. Every judgement call is logged in `DecisionLog.md` with its
 reversal cost. No gameplay number was invented; no written rule was overridden.*
