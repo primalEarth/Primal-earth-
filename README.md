@@ -22,7 +22,8 @@ is in this repository — not in a chat log or a document on someone's desktop.
 | **About to implement anything** | [`Docs/DesignAuthority/07_CONFLICT_REGISTER.md`](Docs/DesignAuthority/07_CONFLICT_REGISTER.md) **first.** Several numbers that look settled are not |
 | **Wondering what state the work is in** | [`Docs/Implementation/CurrentMilestone.md`](Docs/Implementation/CurrentMilestone.md) |
 | **Wondering why something was decided** | [`Docs/Implementation/DecisionLog.md`](Docs/Implementation/DecisionLog.md) |
-| **Picking up this project cold, with no chat history** | [`Docs/HANDOFF_MASTER.md`](Docs/HANDOFF_MASTER.md) — the full record of what was analysed, what was decided, and what is still unruled |
+| **A Claude session picking this up cold** | [`Docs/NEW_SESSION_BOOTSTRAP.md`](Docs/NEW_SESSION_BOOTSTRAP.md) **first** — the complete transfer: the game, the locked numbers, the 75 conflicts, what blocks what, and what to do in order |
+| **Wanting the session narrative** | [`Docs/HANDOFF_MASTER.md`](Docs/HANDOFF_MASTER.md) — what was analysed, what was decided, what is still unruled |
 | **Looking for a specific number or recipe** | `06` calibration · `08` resources · `09` recipes · `10` building · `11` DH map-only data · `12` sheet-only data. If it is in none of them, it may be deliberately undefined — check `07` §6 and **do not invent it** |
 
 ### Why `CLAUDE.md` matters
@@ -91,6 +92,10 @@ Docs/DesignAuthority/
   VisualAtlas/GlobalBuilding/      Approved Building Sheets 1–12 and DH-1
   VisualAtlas/GlobalResources/     Approved Resource Figures 1–11
   VisualAtlas/World/               The authoritative world map, both approved variants
+
+Docs/
+  NEW_SESSION_BOOTSTRAP.md         Complete cold-start handoff — read this first
+  HANDOFF_MASTER.md                Session narrative, 12 parts
 
 Docs/Implementation/
   CurrentMilestone.md              Active phase, ticket, blockers, next steps

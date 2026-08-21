@@ -181,6 +181,8 @@ Current status: **`Docs/Implementation/CurrentMilestone.md`**
 ```
 CLAUDE.md                                    ← you are here
 README.md                                    ← human entry point
+Docs/NEW_SESSION_BOOTSTRAP.md                ← COLD-START HANDOFF, read first
+Docs/HANDOFF_MASTER.md                       session narrative
 Docs/DesignAuthority/
   00_AUTHORITY_STACK.md                      authority ranks, conflict rule, doc register
   01_GAME_CANON.md                           identity, pillars, prohibitions, the world
@@ -259,6 +261,10 @@ Target module layout: `MRCore` · `MRGameplay` · `MRRegions` · `MRDwarvenHighl
 
 ## 10. IF YOU ARE A CLAUDE STARTING FRESH IN THIS REPO
 
+0. **Read `Docs/NEW_SESSION_BOOTSTRAP.md`.** It is the complete transfer of everything the
+   previous sessions established — the game, the locked numbers, the 75 conflicts, which rulings
+   block which phase, the extraction techniques, and what to do in order. Everything below is a
+   summary of it.
 1. Read this file (already done — it loads automatically).
 2. Read `Docs/DesignAuthority/07_CONFLICT_REGISTER.md`. Several numbers that look
    settled are not.

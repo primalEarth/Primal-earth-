@@ -617,8 +617,19 @@ Orcish, Goblin, **Atlantean**, or general Dwarven" — **Atlantean is a playable
 B names its homeland and Variant A deletes it. Variant B also keeps a real-world mythological
 name in a project with an explicit originality policy.
 
-**Needed:** designate one variant as the approved world map, and confirm whether the sixth
-playable race is "Atlantean" or is being renamed.
+**Probable resolution — product-owner evidence, rank 1.** The world map the product owner
+supplied directly at the start of the design handoff is byte-identical (md5 `401b184b…`) to
+**Variant B**, and their own filename for it is
+`PrimalEarth_WorldMap_OFFICIAL_Atlantean_1672x941.png`. Preserved in the repo as
+`SourceDocuments/Originals/14_ProductOwner_WorldMap_OFFICIAL_Atlantean.png`.
+
+A file the product owner supplies, names "OFFICIAL", and presents as the world map is a rank-1
+act, which outranks the ambiguity inside the rank-2 document. **Recommendation: Variant B
+(Atlantean Isle) is the approved world map, and the sixth playable race is Atlantean.**
+
+**Needed:** confirm that reading — one sentence closes it. If instead "Worldscar" is the intended
+rename, Variant A becomes the map and the sixth race needs a new name, since the Global Building
+bible's race list would then reference a place that does not exist.
 
 ### C-60 — "The Five Rivers Confluence" labels four rivers
 

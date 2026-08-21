@@ -1,0 +1,306 @@
+# =============================================================================
+# resource_defaults.yaml
+# Dwarven Highlands Claude Code Implementation Pack — tuning/
+#
+# REGENERATED from: Global Resources, Harvesting and Early Crafting Design
+#                   Bible, Revision 1.0, July 29, 2026  (Copy B)
+#
+# SUPERSEDES the prior version of this file, which was generated from the
+# earlier July 2026 revision (Copy A). Product owner confirmed the metal-cost
+# reduction pass in Copy B is deliberate and authoritative.
+#
+# Three entries present in Copy A but absent from Copy B are RESTORED below
+# and marked `restored_from_copy_a: true`. See notes at the bottom of this
+# file. Restoration is a correction of omission, not a rejection of Copy B.
+# =============================================================================
+
+source: Global Resources, Harvesting and Early Crafting Design Bible, Rev 1.0, July 29 2026
+supersedes: resource_defaults.yaml generated from July 2026 revision
+regenerated_reason: Metal cost pass confirmed by product owner; nine item values and seven metal recipes changed
+
+# -----------------------------------------------------------------------------
+# PLAYER INVENTORY — unchanged between revisions
+# -----------------------------------------------------------------------------
+player_inventory:
+  base_weight_capacity: 100
+  weight_per_invested_point: 10
+  primitive_backpack_bonus: 20
+  movement_penalty_begins_pct: 50
+  strong_penalty_pct: 70
+  encumbered_pct: 85
+  movement_stops_pct: 100
+  temporary_overflow_pct: 125
+  general_slots: 60
+  hotbar_slots: 10
+
+# -----------------------------------------------------------------------------
+# TOOL BIAS — unchanged between revisions
+# -----------------------------------------------------------------------------
+tool_bias:
+  Stone/Flint:
+    Pick: 1.0
+    Axe: 0.45
+  MetalOre/Coal/Salt:
+    Pick: 1.0
+    Axe: 0.25
+  Wood/Hardwood:
+    Axe: 1.0
+    Pick: 0.35
+  Fiber/Reeds/Herbs/Berries:
+    Sickle: 1.0
+    Hands: 0.55
+  BindrootSap:
+    SickleOrAxe: 1.0
+    Hands: 0.4
+  Meat/Hide/Bone/Fur:
+    Knife: 1.0
+    Axe: 0.5
+
+# -----------------------------------------------------------------------------
+# ITEM WEIGHTS AND STACKS
+# Format: [weight_per_unit, stack_size, spoils]
+# CHANGED entries carry an inline previous-value comment.
+# -----------------------------------------------------------------------------
+item_weights_and_stacks:
+  Stone:            [0.40, 100, false]
+  Flint:            [0.20, 200, false]
+  Metal Ore:        [0.80, 100, false]
+  Refined Metal:    [0.60, 100, false]
+  Coal:             [0.25, 200, false]
+  Clay:             [0.20, 200, false]
+  Salt:             [0.10, 300, false]
+  Wood:             [0.25, 100, false]
+  Hardwood:         [0.50, 100, false]
+  Fiber:            [0.02, 500, false]
+  Berries:          [0.03, 200, true]    # CHANGED from 0.05 / 100
+  Medicinal Herbs:  [0.02, 200, true]    # CHANGED from 0.03 / 200
+  Bindroot Sap:     [0.10, 200, false]
+  Seeds:            [0.01, 300, true]    # CHANGED stack from 100; now spoils
+  Raw Meat:         [0.10, 100, true]
+  Hide:             [0.05, 300, false]
+  Bone:             [0.15, 200, false]
+  Fur:              [0.08, 200, false]   # CHANGED from 0.10
+  Common Mushrooms: [0.05, 100, true]
+  Specialized Reeds:[0.03, 200, false]   # RENAMED from "Reeds - specialized item"
+  Binding Paste:    [0.10, 250, false]
+  Fertilizer:       [0.50,  50, false]   # CHANGED from 0.30 / 100
+
+  # --- Restored from Copy A ---
+  # Copy B section 11 still defines the processing chains that PRODUCE these
+  # two items (Raw Meat -> Campfire; Raw Meat + Salt -> preservation) but omits
+  # them from its weight registry. Treated as an omission.
+  Cooked Meat:      [0.10, 100, true]    # restored_from_copy_a: true
+  Preserved Meat:   [0.08, 100, true]    # restored_from_copy_a: true
+
+# -----------------------------------------------------------------------------
+# UNPRICED RESOURCE — REQUIRES PRODUCT-OWNER DECISION
+# Granite is a locked gameplay tag (Resource.Granite) and the sole input to the
+# Dwarven Highlands Granite Reinforcement Kit, but NEITHER revision of the
+# Resources bible assigns it a weight or stack size. P2-005 and P4 cannot
+# balance hauling without it.
+# Proposed value below is a placeholder pending approval.
+# -----------------------------------------------------------------------------
+unpriced_pending_approval:
+  Granite:
+    proposed_weight: 0.50
+    proposed_stack: 100
+    rationale: Heavier than Stone (0.40) to reflect premium construction stone and
+      make Granite hauling a deliberate logistics cost in Highrock.
+    status: NOT APPROVED - do not ship without product-owner confirmation
+
+# -----------------------------------------------------------------------------
+# NODE RESPAWN — unchanged between revisions (minutes, [min, max])
+# -----------------------------------------------------------------------------
+respawn_minutes:
+  Common Rock:         [20, 35]
+  Flint-Rich Rock:     [25, 40]
+  Metal-Bearing Rock:  [35, 55]
+  Coal Deposit:        [35, 55]
+  Clay Deposit:        [20, 35]
+  Salt Deposit:        [30, 50]
+  Rich Mineral Node:   [50, 80]
+  Loose Stone:         [10, 20]
+  Fallen Branch:       [10, 20]
+  Fiber Plant:         [10, 20]
+  Berry Bush:          [15, 25]
+  Medicinal Herbs:     [20, 35]
+  Mushrooms:           [20, 35]
+  River Reeds:         [15, 30]
+  Bindroot Cluster:    [30, 50]
+  Bone Pile:           [30, 60]
+
+tree_respawn_minutes:
+  Young:    [20, 30]
+  Standard: [25, 40]
+  Mature:   [35, 50]
+  Ancient:  [45, 70]
+
+tree_suppression_radius_m:
+  Young:    [8, 10]
+  Standard: [10, 14]
+  Mature:   [14, 18]
+  Ancient:  [18, 24]
+
+# -----------------------------------------------------------------------------
+# PROCESSING CHAINS — unchanged
+# -----------------------------------------------------------------------------
+processing:
+  Refined Metal:
+    ingredients: {Metal Ore: 2}
+    output: 1
+    station: Basic Forge
+    note: Fuel consumed over time, not per-craft. One Coal ~= eight batches;
+      approximately four Wood substitutes for one Coal-equivalent batch.
+  Binding Paste:
+    ingredients: {Bindroot Sap: 2, Clay: 3}
+    output: 1
+    station: Mortar and Pestle
+
+# -----------------------------------------------------------------------------
+# PRIMITIVE RECIPES — unchanged between revisions
+# -----------------------------------------------------------------------------
+recipes_primitive:
+  Stone Pick:        {Stone: 5, Wood: 3, Fiber: 2}
+  Stone Axe:         {Stone: 6, Wood: 4, Fiber: 3}
+  Flint Knife:       {Flint: 4, Wood: 2, Fiber: 2}
+  Primitive Sickle:  {Flint: 3, Wood: 3, Fiber: 4}
+  Wooden Club:       {Wood: 6, Fiber: 3}
+  Stone Spear:       {Wood: 8, Flint: 4, Fiber: 5}
+  Primitive Bow:     {Wood: 12, Fiber: 20}
+  Stone Arrows x5:   {Wood: 5, Flint: 5, Fiber: 5}
+  Torch:             {Wood: 2, Fiber: 4, Coal: 1}
+
+# -----------------------------------------------------------------------------
+# STARTER SURVIVAL EQUIPMENT — unchanged
+# -----------------------------------------------------------------------------
+recipes_starter_equipment:
+  Fiber Clothing Set:  {Fiber: 40}
+  Waterskin:           {Hide: 12, Fiber: 8}
+  Bedroll:             {Fiber: 25, Hide: 12}
+  Primitive Backpack:  {Hide: 18, Fiber: 20}
+  Small Storage Crate: {Wood: 25, Fiber: 10}
+  Repair Bundle:       {Wood: 8, Fiber: 8, Hide: 4}
+
+# -----------------------------------------------------------------------------
+# CRAFTING STATIONS — unchanged
+# -----------------------------------------------------------------------------
+recipes_stations:
+  Campfire:                 {Stone: 15, Wood: 8, Flint: 4}
+  Mortar and Pestle:        {Stone: 40, Wood: 10}
+  Clay Cooking Pot:         {Clay: 20, Stone: 15, Wood: 5}
+  Drying Rack:              {Wood: 30, Fiber: 15}
+  Primitive Rain Collector: {Wood: 35, Fiber: 20, Hide: 10}
+  Compost Bin:              {Wood: 25, Fiber: 15, Clay: 10}
+  Primitive Workbench:      {Wood: 60, Stone: 25, Fiber: 20}
+  Basic Forge:              {Stone: 120, Clay: 60, Wood: 40, Coal: 20}
+  Smithing Bench:           {Refined Metal: 10, Wood: 30, Stone: 50}
+
+# -----------------------------------------------------------------------------
+# BASIC METAL EQUIPMENT — THE CONFIRMED COST PASS
+# Every line below changed. Previous values shown inline.
+# -----------------------------------------------------------------------------
+recipes_basic_metal:
+  Metal Pick:    {Refined Metal: 4, Wood: 3, Hide: 2}   # was RM 5
+  Metal Axe:     {Refined Metal: 5, Wood: 4, Hide: 2}   # was RM 6
+  Metal Knife:   {Refined Metal: 3, Wood: 2, Hide: 1}   # was RM 4, Hide 2
+  Metal Sickle:  {Refined Metal: 4, Wood: 3, Hide: 2}   # was RM 5, Hide 3
+  Metal Sword:   {Refined Metal: 8, Wood: 4, Hide: 3}   # was RM 12, Hide 4
+  Metal Shield:  {Refined Metal: 12, Wood: 8, Hide: 6}  # was RM 15, Wood 10, Hide 5
+
+  # --- Restored from Copy A, re-priced ---
+  # The Metal Hammer is absent from Copy B entirely, but the Building bible
+  # defines repair costs and a Field Repair Station, and the Master Game
+  # Blueprint registers BP_RepairHammer. Something must perform repair.
+  # Copy A priced it at 8 RM + 5 W + 3 H. The confirmed pass cut metal costs
+  # by 20-33%, so the value below applies a consistent 25% reduction.
+  Metal Hammer:  {Refined Metal: 6, Wood: 5, Hide: 3}   # restored, re-priced from 8 RM
+    # status: PROPOSED - confirm price before P1-007 gate
+
+binding_paste_rule: Basic Metal tools and the Smithing Bench do NOT require
+  Binding Paste. Binding Paste enters progression at Metal construction,
+  reinforced gates, advanced stations, pipes, traps, mechanical components,
+  advanced saddles, and siege equipment.
+
+# -----------------------------------------------------------------------------
+# CARRIED EQUIPMENT WEIGHTS — Copy B values; several differ from Copy A
+# Format: [carried_weight, stack]
+# -----------------------------------------------------------------------------
+equipment_weights:
+  Stone Pick:         [2.5, 1]     # CHANGED from 2.0
+  Stone Axe:          [3.0, 1]     # CHANGED from 2.5
+  Flint Knife:        [1.0, 1]
+  Primitive Sickle:   [1.5, 1]
+  Wooden Club:        [2.0, 1]
+  Stone Spear:        [3.5, 1]     # CHANGED from 2.5
+  Primitive Bow:      [2.0, 1]
+  Stone Arrow:        [0.05, 100]  # CHANGED stack from 50
+  Torch:              [1.0, 10]    # CHANGED stack from 5
+  Fiber Clothing Set: [2.0, 1]     # CHANGED from 4.0
+  Waterskin (empty):  [0.5, 1]
+  Waterskin (full):   [2.0, 1]     # CHANGED from 1.5
+  Bedroll:            [3.0, 5]     # CHANGED from 4.0 / stack 1
+  Primitive Backpack: [2.0, 1]
+  Small Storage Crate:[10.0, 1]
+  Repair Bundle:      [2.0, 5]     # CHANGED from 1.0 / stack 10
+  Metal Pick:         [3.0, 1]     # CHANGED from 2.5
+  Metal Axe:          [3.5, 1]     # CHANGED from 3.0
+  Metal Knife:        [1.2, 1]     # CHANGED from 1.25
+  Metal Sickle:       [2.0, 1]     # CHANGED from 1.75
+  Metal Sword:        [4.0, 1]     # CHANGED from 3.5
+  Metal Shield:       [6.0, 1]
+  Metal Hammer:       [3.0, 1]     # restored_from_copy_a: true
+
+station_carried_weights:
+  Campfire: 8
+  Mortar and Pestle: 12
+  Clay Cooking Pot: 10
+  Drying Rack: 15
+  Primitive Rain Collector: 20
+  Compost Bin: 20        # CHANGED from 25
+  Primitive Workbench: 25
+  Basic Forge: 40
+  Smithing Bench: 30
+
+# -----------------------------------------------------------------------------
+# STORAGE — unchanged
+# -----------------------------------------------------------------------------
+storage_capacity:
+  Small Storage Crate:  {slots: 20,  weight: 200}
+  Large Wooden Storage: {slots: 40,  weight: 600}
+  Reinforced Storage:   {slots: 60,  weight: 1200}
+  Resource Vault:       {slots: 100, weight: 3000}
+
+# -----------------------------------------------------------------------------
+# DWARVEN HIGHLANDS BIOME AVAILABILITY — two entries enriched in Copy B
+# -----------------------------------------------------------------------------
+dwarven_highlands_availability:
+  Stone: Abundant
+  Flint: Abundant            # CHANGED from Common - enriches VS1 starter loop
+  Metal Ore: Abundant
+  Coal: Abundant
+  Clay: Common
+  Salt: Common               # CHANGED from Limited
+  Wood: Abundant
+  Fiber: Common
+  Berries: Common
+  Medicinal Herbs: Common
+  Bindroot Sap: Common
+  Freshwater: Abundant
+  Fur: Common
+
+availability_note: The Flint and Salt upgrades directly affect P3-006 (VS1
+  resource distribution). Flint-Rich Rock density and Salt Deposit placement
+  in Lower Stonewater Valley should be re-checked against "Abundant" rather
+  than the previous "Common" and "Limited".
+
+# =============================================================================
+# ACTION ITEMS BEFORE THE P1-007 GATE
+#
+# 1. CONFIRM the restored Metal Hammer price (6 RM + 5 W + 3 H).
+# 2. APPROVE a Granite weight and stack size; currently unpriced in both
+#    revisions and required by P2-005 and P4.
+# 3. CONFIRM Cooked Meat and Preserved Meat restoration.
+# 4. RE-CHECK P3-006 resource placement against the Flint/Salt upgrades.
+# 5. VERIFY Copy B intends Seeds to spoil; Copy A listed them as non-spoiling
+#    and the Farming section does not state a seed shelf life.
+# =============================================================================
